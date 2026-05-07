@@ -1,0 +1,565 @@
+/* ── Stage: pinned by ScrollTrigger, holds map + left column ── */
+.stage {
+  position: relative;
+  height: 100vh;
+  min-height: 640px;
+  width: 100%;
+  background: var(--bg);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Soft fade into the section from above (no hard cut) */
+.stage::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 96px;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(to bottom,
+    var(--bg) 0%,
+    color-mix(in oklab, var(--bg) 70%, transparent) 55%,
+    transparent 100%);
+}
+
+/* Soft fade out into the next section */
+.stage::after {
+  content: "";
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 96px;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(to top,
+    var(--bg) 0%,
+    color-mix(in oklab, var(--bg) 60%, transparent) 55%,
+    transparent 100%);
+}
+
+/* Map wrapper — anchors the disclaimer to the visible map area, not the
+   whole stage. On desktop it fills the section; on mobile it becomes a
+   fixed-height block that sits above the sheet in normal flow. */
+.mapArea {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.chartdiv {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  /* amCharts injects its own positioning */
+}
+
+/* Ambient glow ring behind the globe sphere — dark mode only */
+:global(.dark) .mapArea::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(90vw, 90vh, 700px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at center,
+    rgb(180 120 48 / 0.09) 0%,
+    rgb(180 120 48 / 0.04) 45%,
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Legal disclaimer — Survey of India compliance. Every Indian B2B site needs
+   this caption on any India-shaped map: low-res world geodata cannot be
+   "to scale" or boundary-perfect, and this acknowledgement is standard. */
+.disclaimer {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 2;
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text-secondary);
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  padding: 4px 9px;
+  border-radius: 999px;
+  pointer-events: none;
+  white-space: nowrap;
+  user-select: none;
+  box-shadow: 0 1px 6px rgb(24 23 15 / 0.08);
+}
+
+/* Warm amber veil — matches Autajon mapAnimated-veil pattern in CC palette.
+   Solid for the first ~15%, rapid fade to transparent by ~52%.
+   Uses a warm amber-cream tone (248,235,210) that reads as the "yellow thingy". */
+.veilLeft {
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  z-index: 1;
+  width: 100%;
+  pointer-events: none;
+  /* Subtle cream wash — bg color holds the left column, soft falloff into the map. */
+  background: linear-gradient(to right,
+    var(--bg)                                0%,
+    var(--bg)                               20%,
+    color-mix(in oklab, var(--bg) 92%, transparent)  32%,
+    color-mix(in oklab, var(--bg) 60%, transparent)  44%,
+    color-mix(in oklab, var(--bg) 25%, transparent)  52%,
+    transparent                              60%);
+}
+
+/* ── Left editorial column ───────────────────────────────────── */
+.leftPanel {
+  position: absolute;
+  top: 0; bottom: 0;
+  /* Match the site container: max-width 1800px, horizontal padding clamp(24px, 5vw, 120px), centered. */
+  left: calc((100vw - min(1800px, 100vw)) / 2 + clamp(24px, 5vw, 120px));
+  z-index: 2;
+  width: min(40%, 38rem);
+  padding: clamp(3rem, 9vh, 5rem) clamp(1.5rem, 4vw, 3rem) 6.5rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: clamp(1.25rem, 2.5vh, 1.75rem);
+  pointer-events: none;
+}
+
+.lpIntro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: opacity .45s ease, transform .45s ease;
+}
+.lpIntro.out { opacity: 0; transform: translateY(6px); }
+
+.lpEyebrow {
+  display: inline-flex; align-items: center; gap: .5rem;
+  margin-bottom: 1.1rem;
+  padding: .3rem .7rem .3rem .55rem;
+  border-radius: 999px;
+  background: var(--accent-light);
+  font-size: .64rem; letter-spacing: .14em;
+  font-weight: 700; text-transform: uppercase;
+  color: var(--accent);
+}
+.lpDot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--accent); flex-shrink: 0;
+  animation: pulseDot 1.8s ease-in-out infinite;
+}
+@keyframes pulseDot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.55); opacity: .5; }
+}
+
+.lpTitle {
+  font-weight: 400;
+  line-height: 1.15;
+  font-size: clamp(1.75rem, 2.6vw, 2.4rem);
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin: 0 0 1rem;
+  max-width: 22ch;
+}
+.lpTitle :global(i) {
+  color: var(--accent);
+  font-weight: inherit;
+  font-style: italic;
+}
+
+.lpText {
+  font-size: .95rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0;
+  max-width: 34ch;
+}
+
+/* Hairline rule with label */
+.lpRule {
+  display: flex; align-items: center; gap: .75rem;
+  width: 100%; max-width: 22rem;
+  font-size: .58rem; letter-spacing: .2em;
+  font-weight: 600; text-transform: uppercase;
+  color: var(--accent); opacity: .78;
+}
+.lpRule::before {
+  content: ""; width: 18px; height: 1px;
+  background: rgba(176, 112, 48, 0.5); flex-shrink: 0;
+}
+.lpRule::after {
+  content: ""; flex: 1; height: 1px;
+  background: linear-gradient(to right,
+    rgba(176, 112, 48, 0.45), rgba(176, 112, 48, 0));
+}
+
+/* ── Signals list ─────────────────────────────────────────────── */
+.trendCard {
+  width: 100%;
+  max-width: 26rem;
+  transform: translateY(14px);
+  opacity: 0;
+  transition: transform .7s cubic-bezier(.4,0,.2,1), opacity .7s ease;
+  pointer-events: none;
+}
+.trendCard.show { transform: translateY(0); opacity: 1; pointer-events: auto; }
+
+.tcList {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-direction: column; gap: .85rem;
+}
+.tcItem {
+  display: flex; align-items: center; gap: .85rem;
+  font-size: .85rem; line-height: 1.45;
+  color: var(--text);
+}
+.tcBadge {
+  display: flex; justify-content: center; align-items: center;
+  min-width: 1.6rem; height: 1.6rem; border-radius: 50%;
+  color: #fff; font-weight: 600; font-size: .72rem;
+  flex-shrink: 0;
+  box-shadow: 0 1px 2px rgba(0,0,0,.08);
+}
+.hi { background: var(--accent); }
+.md { background: #4a9a72; }
+.lo { background: #5a8ac8; }
+
+.tcInner { opacity: 1; transform: translateY(0); transition: opacity .3s ease, transform .3s ease; }
+.tcInner.out { opacity: 0; transform: translateY(6px); }
+
+/* ── Controls pill ────────────────────────────────────────────── */
+.controls {
+  position: absolute;
+  bottom: 1.5rem;
+  left: calc((100vw - min(1800px, 100vw)) / 2 + clamp(24px, 5vw, 120px));
+  z-index: 4;
+  background: var(--surface-raised);
+  padding: .5rem .65rem;
+  border-radius: 999px;
+  box-shadow:
+    0 4px 16px rgba(66, 41, 18, .10),
+    0 1px 2px rgba(66, 41, 18, .06);
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  border: 1px solid rgba(176, 112, 48, 0.15);
+}
+.ctrlBtn {
+  position: relative;
+  display: flex; align-items: center; justify-content: center;
+  width: 2.1rem; height: 2.1rem;
+  border-radius: 50%;
+  border: 1px solid rgba(24, 23, 15, 0.35);
+  background: transparent;
+  cursor: pointer;
+  color: var(--text);
+  padding: 0;
+  transition: background .22s, color .22s, border-color .22s, transform .2s;
+}
+.ctrlBtn:active { transform: scale(.94); }
+.ctrlBtn:hover { background: var(--text); color: #fff; border-color: var(--text); }
+.ctrlBtn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.ctrlBtn.paused { background: var(--text); color: #fff; border-color: var(--text); }
+.ctrlBtn svg { pointer-events: none; }
+.ctrlSep {
+  width: 1px; height: 1.1rem;
+  background: rgba(176, 112, 48, 0.25);
+  margin: 0 .15rem;
+}
+
+/* Progress bar */
+.prog {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
+  background: rgba(0, 0, 0, 0.06);
+  z-index: 4;
+}
+.progFill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transition: width .25s linear;
+}
+
+/* Region dots — top-right indicator */
+.regionDots {
+  position: absolute;
+  top: 1.75rem;
+  right: clamp(1.25rem, 2.5vw, 2.5rem);
+  z-index: 4;
+  display: flex; align-items: center; gap: .6rem;
+  padding: .5rem .75rem;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  backdrop-filter: blur(8px);
+}
+.regionDot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: rgba(24, 23, 15, 0.2);
+  transition: background .3s ease, transform .3s ease;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+.regionDot.on {
+  background: var(--accent);
+  transform: scale(1.3);
+}
+
+/* ── Waiting-state eyebrow (muted, no severity color) ────────── */
+.lpEyebrowWaiting {
+  background: rgba(24, 23, 15, 0.06);
+  color: var(--text-secondary, #6b6b6b);
+}
+.lpEyebrowWaiting .lpDot {
+  background: var(--text-secondary, #9b9b9b);
+  animation: pulseDot 1.6s ease-in-out infinite;
+}
+
+/* ── Severity dot tints ───────────────────────────────────────── */
+.dot_hi { background: var(--accent); }
+.dot_md { background: #4a9a72; }
+.dot_lo { background: #5a8ac8; }
+
+/* ── Breath-fade wrapper for trend swap ──────────────────────── */
+.lpBreath {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+/* ── Meta row (city pills, articles count) ───────────────────── */
+.lpMeta {
+  display: flex; flex-wrap: wrap; gap: .5rem;
+  margin-top: .85rem;
+}
+.lpMetaPill {
+  display: inline-flex; align-items: center;
+  padding: .28rem .65rem;
+  border-radius: 999px;
+  background: var(--accent-light, rgba(176, 112, 48, 0.10));
+  color: var(--accent);
+  font-size: .68rem; letter-spacing: .04em;
+  font-weight: 600;
+  border: 1px solid rgba(176, 112, 48, 0.18);
+}
+
+/* ── In-panel progress (replaces bottom hairline on mobile) ──── */
+.lpProgress {
+  width: 100%; max-width: 26rem;
+  display: flex; flex-direction: column; gap: .4rem;
+  margin-top: .5rem;
+}
+.lpProgressTrack {
+  width: 100%; height: 3px;
+  background: rgba(176, 112, 48, 0.15);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.lpProgressFill {
+  height: 100%; width: 0%;
+  background: var(--accent);
+  /* rAF-driven width — no transition or the bar lags / fights the timer */
+  transition: none;
+}
+.lpProgressLabel {
+  display: flex; justify-content: space-between;
+  font-size: .58rem; letter-spacing: .18em;
+  font-weight: 600; text-transform: uppercase;
+  color: var(--accent); opacity: .78;
+}
+
+/* ── Eyebrow separator dot ───────────────────────────────────── */
+.lpEyeSep { opacity: .4; margin: 0 .1rem; }
+
+/* ── Scene dots inside the controls row ──────────────────────── */
+.ctrlDot {
+  width: 7px; height: 7px; border-radius: 50%;
+  border: none; padding: 0; cursor: pointer;
+  background: rgba(24, 23, 15, 0.2);
+  transition: background .3s ease, transform .3s ease;
+  flex-shrink: 0;
+}
+.ctrlDot.on { background: var(--accent); transform: scale(1.4); }
+
+/* ── Mobile bottom-sheet wrapper ─────────────────────────────── */
+/* On desktop this element is invisible — display:contents means
+   its children participate in layout as if it doesn't exist. */
+.mobileSheet { display: contents; }
+.mobileHandle { display: none; }
+.mobileHandleBar { display: none; }
+
+/* ── Tablet (768–1023px) — compact horizontal ────────────────── */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .leftPanel { width: min(38%, 28rem); padding: 2rem 1.75rem 6rem; }
+  .veilLeft  { width: min(52%, 46rem); }
+  .controls  { left: 1.75rem; }
+}
+
+/* ── Mobile (≤ 767px) — stacked: map on top, sheet below ─────── */
+@media (max-width: 767px) {
+  /* Stage flows naturally — no fixed viewport height, no overflow clip,
+     so the page can scroll past it like any other section. */
+  .stage {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+  /* Drop the gradient fade overlays — they sit at z:3 and block touches. */
+  .stage::before,
+  .stage::after { display: none; }
+
+  .veilLeft { display: none; }
+
+  /* Map area becomes a fixed-height block in normal flow */
+  .mapArea {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: 60vh;
+    min-height: 380px;
+  }
+  /* Allow vertical page scroll to pass through the map. amCharts' default
+     touch-action steals the gesture; pan-y restores native scrolling
+     while still allowing the user to interact with markers via tap. */
+  .chartdiv { touch-action: pan-y; }
+
+  /* Sheet overlaps the map's bottom edge by 20px — lift the disclaimer
+     above the overlap zone so it isn't clipped by the white sheet. */
+  .disclaimer {
+    bottom: 34px;
+  }
+
+  /* Sheet sits below the map in normal flow — slight overlap for the
+     sheet-card look, no absolute positioning, no scroll trap. */
+  .mobileSheet {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
+    margin-top: -20px;
+    background: var(--surface-raised, #fff);
+    border-radius: 20px 20px 0 0;
+    padding: 0 clamp(12px, 4vw, 22px) calc(28px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -4px 40px rgba(24, 23, 15, .14);
+    pointer-events: auto;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Drag handle (decorative — sheet is in normal flow, no actual drag) */
+  .mobileHandle {
+    display: flex;
+    justify-content: center;
+    padding: 12px 0 4px;
+    flex-shrink: 0;
+  }
+  .mobileHandleBar {
+    display: block;
+    width: 36px; height: 4px; border-radius: 2px;
+    background: rgba(24, 23, 15, .12);
+  }
+
+  /* Left panel resets to in-flow inside the sheet */
+  .leftPanel {
+    position: static;
+    width: 100%; max-width: none;
+    padding: 8px 0 0;
+    justify-content: flex-start;
+    pointer-events: auto;
+    gap: .75rem;
+    align-items: stretch;
+  }
+
+  /* Use full sheet width — desktop ch caps clip mid-word on phones */
+  .lpBreath {
+    align-items: stretch;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .lpTitle {
+    max-width: 100%;
+    font-size: clamp(1.35rem, 5.2vw, 1.85rem);
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+    hyphens: auto;
+  }
+  .lpText {
+    max-width: 100%;
+    font-size: 0.9rem;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+  }
+  /* Pill badge: keep desktop scale (do not shrink) — only layout wraps */
+  .lpEyebrow {
+    flex-wrap: wrap;
+    max-width: 100%;
+    row-gap: 0.35rem;
+    align-self: flex-start;
+    padding: 0.38rem 0.8rem 0.38rem 0.6rem;
+    margin-bottom: 0.85rem;
+    border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
+    box-shadow: 0 2px 14px rgba(24, 23, 15, 0.07);
+  }
+  .lpEyebrow .lpDot {
+    width: 7px;
+    height: 7px;
+  }
+  .lpProgress {
+    max-width: 100%;
+    width: 100%;
+  }
+  .lpProgressTrack {
+    height: 4px;
+  }
+  .lpProgressLabel {
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    opacity: 0.92;
+  }
+  .lpMeta {
+    max-width: 100%;
+  }
+
+  /* Controls reset to in-flow row at the bottom of the sheet */
+  .controls {
+    position: static;
+    bottom: auto; left: auto;
+    transform: none;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    padding: 0;
+    border-radius: 0;
+    width: 100%;
+    margin-top: 12px;
+    justify-content: center;
+    gap: 0.7rem;
+    flex-wrap: nowrap;
+  }
+  .ctrlBtn {
+    width: 2.4rem; height: 2.4rem;
+    flex-shrink: 0;
+  }
+  .ctrlSep {
+    margin: 0 .35rem;
+    flex-shrink: 0;
+  }
+
+  .regionDots { display: none; }
+
+  /* Hide the thin bottom progress stripe — the in-sheet bar handles it */
+  .prog { display: none; }
+}

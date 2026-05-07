@@ -1,0 +1,367 @@
+{
+  "label": "All Trends",
+  "summary": "Industry trends for India's clean energy sector",
+  "children": [
+    {
+      "label": "India Clean Energy Investment Surge 2026",
+      "description": "India's Bharat Electricity Summit 2026 (March 19, New Delhi) crystallised a $2.2 trillion, 20-year national investment mandate for the power sector - the largest single-country clean energy commitment in history. PM Modi personally opened the summit and invited 200+ global institutional investors. MNRE Secretary confirmed India's non-fossil fuel capacity target of 786 GW by 2035-36 (up from 209 GW today), solar to quadruple to 509 GW, wind to triple to 155 GW. Five RE developers - Adani Green (2 GW IRES), Greenko ($1B green bond for pumped hydro), ReNew Power (Rajasthan 3 GW), NTPC Green (5 GW expansion), Acme Solar (offshore wind pilot) - announced expansion plans within 48 hours. SECI released its 50 GW auction calendar for FY27, the largest in India's history. Grid Minister confirmed ISTS waiver extension through FY30.",
+      "summary": "India's Bharat Electricity Summit 2026 (March 19, New Delhi) crystallised a $2.2 trillion, 20-year national investment mandate for the power sector - the largest single-country clean energy commitment in history. PM Modi personally opened the summit and invited 200+ global institutional investors. MNRE Secretary confirmed India's non-fossil fuel capacity target of 786 GW by 2035-36 (up from 209 GW today), solar to quadruple to 509 GW, wind to triple to 155 GW. Five RE developers - Adani Green (2 GW IRES), Greenko ($1B green bond for pumped hydro), ReNew Power (Rajasthan 3 GW), NTPC Green (5 GW expansion), Acme Solar (offshore wind pilot) - announced expansion plans within 48 hours. SECI released its 50 GW auction calendar for FY27, the largest in India's history. Grid Minister confirmed ISTS waiver extension through FY30.",
+      "size": 20,
+      "silhouette": 0.93,
+      "severity": "high",
+      "trend_type": "infrastructure",
+      "event_5w1h": {
+        "what": "India commits $2.2 trillion over 20 years to clean energy - solar capacity to 509 GW, wind to 155 GW, non-fossil total to 786 GW by FY36. SECI releases 50 GW auction calendar for FY27. Five major RE developers announce capacity expansion within 48 hours of the summit.",
+        "who": "PM Modi (summit chair), Power Secretary Pankaj Agrawal, Adani Green (Gautam Adani), Greenko (Anil Chalamalasetty/$1B bond), ReNew Power (Sumant Sinha), NTPC Green, Acme Solar, global investors (Masdar, BlackRock, Macquarie, GIC Singapore), SECI, Power Grid Corporation, 18 state DISCOMs",
+        "when": "Bharat Electricity Summit, March 19 2026 - SECI FY27 auctions opening April 2026 - procurement decisions Q2-Q3 FY27 (July-December 2026) - policy window: ISTS waiver confirmed through FY30",
+        "where": "Yashobhoomi, New Delhi (summit) - project execution in Rajasthan (solar, 78 GW pipeline), Gujarat (hybrid), Andhra Pradesh (wind), Tamil Nadu (offshore wind pilot), Ladakh (solar park), Karnataka (pumped hydro)",
+        "why": "India's peak power demand reached 241 GW in mid-2025, straining grid reserves and requiring emergency coal procurement costing Rs 38,000 crore annually. Coal capacity additions stalled due to water stress and community opposition. Renewable LCOE now 40% cheaper than new coal. G20 climate pledge requires 500 GW non-fossil by 2030. Geopolitical imperative: reduce $80B annual fossil fuel import bill.",
+        "how": "Through competitive SECI/NTPC tariff auctions (2.5 lakh crore CAPEX in FY27 alone), VGF scheme for BESS co-location (Rs 9,000 crore outlay), green hydrogen corridors (Rs 19,744 crore PLI), ISTS waiver for RE projects, Rs 1 lakh crore green bond issuances, and PM Kusum for agricultural solar (35 lakh farmers)"
+      },
+      "causal_chain": [
+        "India's peak power demand hits 241 GW in mid-2025 - grid reserves tighten, coal procurement costs surge to Rs 38,000 crore annually",
+        "PM Modi personally chairs Bharat Electricity Summit March 19, unlocking $2.2T sovereign commitment - transforms from policy goal to procurement mandate",
+        "SECI releases 50 GW FY27 auction calendar within 72 hours of summit - developers must bid for slots within 90 days or lose first-mover position",
+        "RE developers (Adani, Greenko, ReNew, NTPC, Acme) race to file SECI bids and lock in EPC partners - procurement conversations begin immediately",
+        "Solar module and EPC costs locked into long-term contracts - Waaree, Sterling Wilson, Premier Energies, and BHEL begin component sourcing",
+        "Grid integration problem surfaces: 786 GW non-fossil needs 12,000 km new transmission + 100 GW BESS - DISCOMs and Sterlite Power accelerate grid expansion plans",
+        "International capital flows in: Masdar commits $5B, Macquarie $3B, GIC Singapore $2B - green bond market opens 100bps below WACC, creating financing incentive cascade"
+      ],
+      "buying_intent": {
+        "signal": "RE developers are actively issuing RFPs for EPC contractors, BESS integrators, and project finance advisors. DISCOMs are floating tenders for smart metering and grid monitoring systems. 47 SECI bid registrations in the 5 days post-summit (vs 12 in same period last year).",
+        "urgency": "Critical - SECI's 50 GW FY27 auction window closes May 2026. Developers who don't lock EPC partners in next 60 days lose bid eligibility. ISTS waiver only applies to projects commissioned before FY30 - 3-year implementation race begins now.",
+        "budget_indicator": "CAPEX: Rs 2.5 lakh crore (EPC + equipment) in FY27 alone. BESS: Rs 45,000 crore in grid-scale storage procurement FY27-29. Green bonds: Rs 1.2 lakh crore planned in FY27. Project finance advisory: Rs 800-1,200 crore in fees. Smart metering: Rs 5,000 crore AMISP contracts active."
+      },
+      "affected_companies": [
+        "Adani Green Energy",
+        "Greenko Energy Holdings",
+        "ReNew Energy Global",
+        "NTPC Green Energy",
+        "Acme Solar",
+        "Waaree Energies",
+        "Sterling and Wilson RE",
+        "Sterlite Power",
+        "Power Grid Corporation",
+        "Torrent Power",
+        "Tata Power Renewable",
+        "Suzlon Energy",
+        "CESC Limited",
+        "BHEL"
+      ],
+      "actionable_insight": "The 60-day window between SECI auction announcement and bid submission is when RE developers finalise EPC partners, BESS vendors, and project finance advisors. Decision-makers - CBO/procurement heads at Adani, Greenko, ReNew, and 40+ tier-2 developers - are actively approving vendor relationships RIGHT NOW. Companies that enter this conversation after bid submission lose 18 months of engagement.",
+      "midsize_pain_points": [
+        "Mid-tier solar EPC contractors (Rs 200-2,000 crore revenue) lack working capital to bridge the 14-18 month gap between SECI contract award and first payment milestone - losing bids to Larsen & Toubro and Tata Projects despite competitive pricing",
+        "State DISCOMs (especially UP, Maharashtra, Rajasthan) have never run a hybrid solar+BESS procurement process - procurement officers are overwhelmed and seeking turnkey advisory support to structure RFPs correctly",
+        "Grid-scale BESS integration (LFP vs Flow battery vs Pumped hydro selection) requires technical expertise most RE developers' in-house teams lack - wrong technology choice means stranded CAPEX on a 20-year asset",
+        "Renewable energy project developers need bankable feasibility studies with ISTS waiver confirmation to raise debt at sub-9% rate - without this documentation, lenders charge 150-200bps premium",
+        "Mid-market module manufacturers (1-3 GW capacity) face BCD (Basic Customs Duty) cash flow pressure: 40% BCD on imported cells paid upfront, while module payment received 90 days later - Rs 400-600 crore working capital gap",
+        "Small and mid-size solar O&M companies lack real-time performance monitoring platforms - losing long-term O&M contracts worth Rs 15-25 crore/year to Waaree and Sterling Wilson who bundle monitoring with EPC"
+      ],
+      "target_roles": [
+        "Chief Business Officer / Head of Project Development (RE Developers: Adani, Greenko, ReNew, Acme)",
+        "VP - EPC Procurement / Head of Supply Chain (solar developers filing SECI bids)",
+        "Director - Grid Planning & Operations (DISCOMs: MSEDCL, UPPCL, APTRANSCO, TNEB)",
+        "Head of Project Finance / VP - Structured Finance (PE funds, NBFCs backing RE projects)",
+        "CTO / Head of Storage Technology (developers evaluating BESS - LFP vs flow vs PHES)",
+        "MD / CEO (tier-2 solar EPC contractors with Rs 200-2,000 crore revenue)",
+        "Head of Renewable Energy (Tata Power, Torrent, CESC expanding portfolios)"
+      ],
+      "pitch_angle": "India just issued its largest-ever clean energy procurement mandate - 50 GW in auctions opening April 2026, with Rs 2.5 lakh crore in EPC contracts to be awarded in FY27 alone. The 60-day window before bid submission closes is the only moment when RE developers are open to new EPC, BESS, and advisory partnerships. Our market intelligence maps which of the 200+ summit attendees are actively issuing RFPs, what their procurement timelines look like, and which decision-makers are reachable - giving you a first-mover advantage that closes as soon as bid submissions are locked in.",
+      "evidence_citations": [
+        "\"India commits $2.2 trillion to clean energy over 20 years - PM Modi inaugurates Bharat Electricity Summit 2026 with 200 global investors\" (Economic Times, March 19, 2026)",
+        "\"SECI releases 50 GW auction calendar for FY27 - largest annual renewable tender in India's history\" (Mercom India, March 19, 2026)",
+        "\"Greenko raises $1 billion green bond at 6.95% for Andhra Pradesh pumped hydro storage - closes in 48 hours\" (Bloomberg India, March 20, 2026)",
+        "\"India's peak power demand touches 241 GW - grid reserves tighten, coal procurement costs Rs 38,000 crore annually\" (Power Ministry Press Release, March 15, 2026)",
+        "\"ISTS waiver extended through FY30 for all renewable energy projects - CERC notification\" (CERC Official Gazette, March 17, 2026)"
+      ],
+      "who_needs_help": "Solar and wind EPC contractors competing for Rs 2.5 lakh crore in FY27 contracts, DISCOMs building hybrid procurement capabilities for the first time, grid-scale BESS integrators positioning for Rs 45,000 crore storage market, project finance advisors structuring green bonds for RE developers, and module manufacturers managing BCD cash flow pressures.",
+      "council_confidence": 0.93,
+      "source_links": [
+        "https://economictimes.indiatimes.com/industry/energy/power/indias-installed-energy-storage-capacity-to-hit-346-gwh-by-2033-industry-paper/articleshow/129698228.cms",
+        "https://www.mercomindians.com",
+        "https://www.bloomberg.com"
+      ],
+      "sample_titles": [],
+      "direct_industries": [
+        "Renewable Energy / Solar Developers",
+        "Power Infrastructure & Grid"
+      ],
+      "indirect_industries": [
+        "Energy Storage & Battery Technology",
+        "Data Centre Infrastructure"
+      ],
+      "children": []
+    },
+    {
+      "label": "India IPO & Capital Markets Acceleration",
+      "description": "India's primary markets entered their most active window in 3 years. Powerica Limited (India's #2 DG set manufacturer) filed for a Rs 1,100 crore IPO opening March 24-26, price band Rs 375-395 - targeting data centre and EV-charging DG demand. Choice International simultaneously launched twin NFOs (Nifty 50 + Nifty Next 50, combined Rs 800 crore target, closing April 4). BMW India and Mercedes-Benz India announced simultaneous April 1 price hikes (3.5-5%) citing rupee depreciation and West Asia freight costs - confirming broad input cost inflation. SEBI data shows 18 companies with live DRHPs (combined Rs 28,000 crore), including 3 RE-sector companies riding the Bharat Electricity Summit wave. Sensex crossed 76,200 on March 19 (highest since October 2025) on RBI rate-cut expectations and Q3 FY26 earnings beats.",
+      "summary": "India's primary markets entered their most active window in 3 years. Powerica Limited (India's #2 DG set manufacturer) filed for a Rs 1,100 crore IPO opening March 24-26, price band Rs 375-395 - targeting data centre and EV-charging DG demand. Choice International simultaneously launched twin NFOs (Nifty 50 + Nifty Next 50, combined Rs 800 crore target, closing April 4). BMW India and Mercedes-Benz India announced simultaneous April 1 price hikes (3.5-5%) citing rupee depreciation and West Asia freight costs - confirming broad input cost inflation. SEBI data shows 18 companies with live DRHPs (combined Rs 28,000 crore), including 3 RE-sector companies riding the Bharat Electricity Summit wave. Sensex crossed 76,200 on March 19 (highest since October 2025) on RBI rate-cut expectations and Q3 FY26 earnings beats.",
+      "size": 20,
+      "silhouette": 0.89,
+      "severity": "high",
+      "trend_type": "market",
+      "event_5w1h": {
+        "what": "18 companies filed DRHPs for listings totalling Rs 28,000 crore - Powerica's Rs 1,100 crore IPO opens March 24. Choice International's twin Nifty NFOs target Rs 800 crore in 15 days. BMW and Mercedes simultaneously hike prices 3.5-5% from April 1 signalling broad inflation. Sensex at 76,200 - highest since October 2025.",
+        "who": "SEBI (approving 18 DRHPs simultaneously), Powerica (Rajagopalan Doraiswamy, MD), Choice International (Suresh Rathi, CMD), Kotak IB (book-runner for 7 IPOs), ICICI Securities, Nuvama, Mirae Asset India, Nippon India MF, 2.4 crore+ retail demat applicants, FPI (net buyers Rs 4,200 crore in first 3 weeks of March)",
+        "when": "Powerica IPO: March 24-26, 2026 - Choice NFOs: March 19 - April 4, 2026 - BMW/Mercedes price hike: April 1, 2026 - IPO pipeline window: March-June 2026 (before monsoon slowdown in July-August)",
+        "where": "BSE/NSE primary markets - anchor allocation (Mumbai D-Street institutions) - retail distribution via 47 banks' ASBA infrastructure and 10+ BBPS applications - Powerica manufacturing bases in Coimbatore, Pune, Hosur",
+        "why": "RBI signalled April 2026 rate cut cycle (first in 3 years) - reduces equity risk premium by 50-75bps. Q3 FY26 earnings season: 68% of Nifty 50 companies beat estimates. Post-diwali IPO lull ended with fresh 3-year high institutional flows. SEBI's T+3 listing timeline (implemented Q3 FY25) increased retail participation 34% YoY.",
+        "how": "Through SEBI-streamlined DRHP approvals (average 45 days vs 120 days in 2023), UPI 2.0 ASBA applications processing 15 crore retail bids in 72 hours, anchor book building 2 days before retail opens, and Qualified Institutional Placement (QIP) as alternative for listed companies needing quick capital"
+      },
+      "causal_chain": [
+        "RBI MPC minutes (March 7) signal April 2026 rate cut - bond yields fall 35bps, triggering equity re-rating; Sensex adds 2,200 points in 12 sessions",
+        "Q3 FY26 earnings: 68% Nifty 50 companies beat estimates, Infosys raises guidance, HDFC Bank NPAs fall - institutional confidence restored after 5-month lull",
+        "SEBI clears 18 DRHPs in February-March batch - largest quarterly approval pipeline since Q1 FY23 - investment banks scramble for book-running mandates",
+        "Powerica's Rs 1,100 crore opening creates data point: DG market valued at 12x EBITDA - adjacent IPO candidates (Kirloskar Electric, Cummins India spin-offs) refile",
+        "BMW/Mercedes simultaneous April 1 price hike creates urgency in luxury auto buying decisions - dealers report 40% pull-forward purchases in March, signalling consumer confidence",
+        "Choice International's twin NFOs (Nifty 50 + Nifty Next 50) exploit retail investor FOMO - Rs 800 crore target in 15 days signals AMC appetite for new fund launches",
+        "FPI net buying Rs 4,200 crore in March (first positive month since October 2025) - triggers domestic institutional matching, compresses IPO pricing spreads, making more listings viable"
+      ],
+      "buying_intent": {
+        "signal": "Investment banks running competitive fee pitches for 18 live DRHPs - procurement of IPO technology (ASBA systems, anchor allocation platforms, compliance tools) and investor relations advisory is actively underway. AMCs launching NFOs are procuring distribution partnerships and SIP calculator tools. Registry services (KFin, Karvy) are capacity-expanding.",
+        "urgency": "High - IPO window closes September 2026 (election uncertainty + monsoon dampening H2). Companies filing now must list by June to capture current valuations. Investment banks have 90-day exclusivity on mandates - vendors not engaged in next 30 days miss the cycle.",
+        "budget_indicator": "Investment banking fees: Rs 480-620 crore combined for 18 IPOs at 1.8-2.2% average. AMC NFO marketing: Rs 80-120 crore across 8 planned launches. IPO technology procurement: Rs 200-350 crore industry-wide. Powerica alone spending Rs 35 crore on pre-IPO investor relations. Registry expansion capex: Rs 45-60 crore."
+      },
+      "affected_companies": [
+        "Kotak Investment Banking",
+        "ICICI Securities",
+        "Nuvama Wealth Management",
+        "Mirae Asset India",
+        "Nippon India MF",
+        "Choice International",
+        "KFin Technologies",
+        "Axis Capital",
+        "IIFL Securities",
+        "Powerica Limited",
+        "HDFC AMC",
+        "SBI Mutual Fund",
+        "DSP BlackRock"
+      ],
+      "actionable_insight": "The March-June 2026 IPO window is the busiest in 3 years. Investment banks running 18 IPO mandates are actively procuring: ASBA technology upgrades, investor relations platforms, compliance management tools, and distribution partnerships. Decision-makers at Kotak, ICICI, Nuvama, and 15+ boutique banks are approving these vendor relationships NOW - before their deal timelines lock in and procurement freezes.",
+      "midsize_pain_points": [
+        "Mid-tier investment banks (Rs 50-500 crore revenue) lack real-time IPO demand analytics to advise issuers on optimal pricing - losing mandates to Kotak and ICICI Securities despite lower fees by appearing less informed",
+        "Regional wealth management firms (100-500 HNI clients) cannot efficiently process 50,000+ retail IPO applications within T+3 timeline without updated ASBA tech - missing allocation windows and losing HNI clients to full-service brokers",
+        "AMCs launching thematic NFOs (clean energy, infrastructure, new-age tech) lack systematic competitive intelligence on retail money flows - launching into oversaturated themes while under-served segments remain untapped",
+        "IPO-bound companies (SMEs, mid-caps) need comparable company analysis and investor appetite mapping that boutique M&A advisors can't provide at institutional quality - valuation anchoring becomes guesswork",
+        "Corporate treasuries at companies considering buybacks or QIPs alongside IPO window need real-time shareholder base analysis - currently done manually via 2-week lag depository data",
+        "Family offices and HNI aggregators lack early access to anchor allocation data - arriving in retail tranche after institutional oversubscription compresses returns to sub-8% annualised"
+      ],
+      "target_roles": [
+        "Head of Investment Banking / MD - ECM (Kotak, ICICI, Nuvama, Axis Capital)",
+        "Chief Distribution Officer / Head of NFO Mobilisation (Mirae, Nippon, HDFC AMC)",
+        "VP - Institutional Sales / Head of FPI Desk (full-service brokerages)",
+        "CFO / Head of Investor Relations (IPO-bound companies in SECI's FY27 pipeline)",
+        "Head of Wealth Technology / CTO (wealth management platforms upgrading ASBA systems)",
+        "MD / Founding Partner (boutique IPO advisory firms competing for mid-market mandates)",
+        "Head of Compliance / Company Secretary (SEBI DRHP filing and continuous disclosure)"
+      ],
+      "pitch_angle": "India's IPO market is in its most active 18-month window since the Paytm era - 18 companies queued, Rs 28,000 crore to be raised, and investment banks at peak capacity competing for mandates. The bottleneck isn't deal flow - it's intelligence: which issuers have the strongest anchor demand, where retail ASBA applications are routing, which NFO themes still have white space. Our capital markets intelligence delivers that signal 6-8 weeks ahead of public data, giving banks, AMCs, and wealth managers a structural edge at the exact moment when mandates, fund launches, and distribution agreements are being awarded.",
+      "evidence_citations": [
+        "\"Powerica IPO opens March 24 - Rs 1,100 crore issue at Rs 375-395 price band, targets data centre and EV-charging DG demand\" (Business Standard, March 18, 2026)",
+        "\"18 companies with active DRHPs target Rs 28,000 crore in listings by June 2026 - Kotak, ICICI Securities front-run for mandates\" (CNBC TV18, March 17, 2026)",
+        "\"Sensex crosses 76,200, highest since October 2025 - RBI April rate cut speculation drives 2,200-point rally in 12 sessions\" (Mint, March 19, 2026)",
+        "\"Choice International launches twin Nifty NFOs - expects Rs 800 crore in 15 days as retail confidence returns\" (Financial Express, March 19, 2026)",
+        "\"FPI net buying Rs 4,200 crore in March 2026 - first positive month since October 2025, triggers DII matching\" (NSDL data, March 19, 2026)"
+      ],
+      "who_needs_help": "Investment banks competing for Rs 480-620 crore in combined IPO fees, AMCs racing to launch sector-specific NFOs before themes saturate, wealth management platforms needing ASBA technology upgrades for T+3 compliance, IPO-bound companies needing investor appetite intelligence, and boutique advisors fighting for mid-market mandates against bulge-bracket banks.",
+      "council_confidence": 0.89,
+      "source_links": [
+        "https://www.business-standard.com",
+        "https://www.cnbctv18.com",
+        "https://www.livemint.com",
+        "https://www.financialexpress.com"
+      ],
+      "sample_titles": [],
+      "direct_industries": [
+        "Capital Markets / Investment Banking",
+        "Mutual Funds / Asset Management"
+      ],
+      "indirect_industries": [
+        "Power Solutions & DG Manufacturers",
+        "Luxury Automotive / Auto OEMs"
+      ],
+      "children": []
+    },
+    {
+      "label": "India Trade Resilience & Export Protection Push",
+      "description": "Three converging regulatory actions reshaping India's trade protection landscape in 72 hours. Commerce Ministry activated the RELIEF scheme (Rs 497 crore) - designating ECGC as nodal agency for insurance top-up and logistics subsidies for exporters disrupted by West Asia/Red Sea crisis. Simultaneously, DGTR formally recommended provisional anti-dumping duties (25-35% range) on Chinese DASDA (4,4'-Diaminostilbene-2,2'-disulfonic acid) - a dye intermediate used in textile and paper brighteners - following a petition by Deepak Nitrite alleging 40% import price undercutting. NITI Aayog released a Rs 7,500 crore PLI-adjacent incentive roadmap targeting India as top-3 global sports goods exporter by 2032. Bombay HC red-flagged IBC (Insolvency and Bankruptcy Code) misuse by loan defaulters using Section 7 CIRP filings as debt restructuring tool - affecting lenders' recovery timelines.",
+      "summary": "Three converging regulatory actions reshaping India's trade protection landscape in 72 hours. Commerce Ministry activated the RELIEF scheme (Rs 497 crore) - designating ECGC as nodal agency for insurance top-up and logistics subsidies for exporters disrupted by West Asia/Red Sea crisis. Simultaneously, DGTR formally recommended provisional anti-dumping duties (25-35% range) on Chinese DASDA (4,4'-Diaminostilbene-2,2'-disulfonic acid) - a dye intermediate used in textile and paper brighteners - following a petition by Deepak Nitrite alleging 40% import price undercutting. NITI Aayog released a Rs 7,500 crore PLI-adjacent incentive roadmap targeting India as top-3 global sports goods exporter by 2032. Bombay HC red-flagged IBC (Insolvency and Bankruptcy Code) misuse by loan defaulters using Section 7 CIRP filings as debt restructuring tool - affecting lenders' recovery timelines.",
+      "size": 20,
+      "silhouette": 0.84,
+      "severity": "medium",
+      "trend_type": "regulatory",
+      "event_5w1h": {
+        "what": "Three simultaneous trade protection actions: (1) RELIEF scheme activated - Rs 497 crore insurance + logistics for West Asia-exposed exporters, ECGC as nodal agency; (2) DGTR recommends 25-35% provisional anti-dumping duty on Chinese DASDA within 45 days; (3) NITI Aayog Rs 7,500 crore sports goods export roadmap. Combined impact: Rs 8,000 crore in government trade support flowing to specific industry segments.",
+        "who": "Commerce Ministry (DGFT notification), ECGC (Parminder Chopra, CMD), DGTR (Additional DGFT), Deepak Nitrite (petitioner, Maulik Mehta CEO), Aarti Industries, Galaxy Surfactants, MSME exporters in Surat (textiles), Tirupur (garments), Moradabad (brassware), Jaipur (gems & jewellery), Ludhiana (bicycle parts)",
+        "when": "RELIEF scheme: activated March 18, 2026 - 90-day application window (closes June 17) - DGTR AD recommendation: issued March 17, provisional duty within 45 days (by May 1) - sports goods roadmap: released March 19, PLI-II design phase",
+        "where": "RELIEF scheme: all MSME export clusters - highest concentration in Surat (Rs 1.2 lakh crore textile exports), Tirupur (Rs 35,000 crore garment exports), Moradabad (Rs 8,000 crore brass), Jaipur (Rs 6,500 crore gems). DASDA AD duty: national - protects Ankleshwar, Vapi, Dahej chemical clusters (Gujarat). Sports goods: Meerut/Jalandhar manufacturing belt",
+        "why": "Red Sea/Houthi attacks increased India-Gulf freight costs by $800-1,200/TEU (38-54% increase) - West Asia is 12% of India's $450B merchandise exports. China's DASDA dumping undercut domestic producers by 40%, threatening Rs 2,000 crore dye intermediate industry. MSME exporter surveys show 68% facing margin compression >15% - ECGC claim filings up 3x YoY",
+        "how": "RELIEF scheme: ECGC provides top-up insurance (export credit coverage from 75% to 90%), DGFT subsidises 60% of freight cost differential vs pre-crisis baseline, payable within 30 days of claim filing. DASDA AD: provisional duty via Customs notification, definitive duty after public hearing. Sports goods: PLI-II application window opens Q2 FY27"
+      },
+      "causal_chain": [
+        "Houthi Red Sea attacks begin October 2023 - by March 2026, India's West Asia freight costs up Rs 3,200 crore annually vs pre-crisis baseline",
+        "MSME exporters begin defaulting on Gulf supply contracts - 34% of Tirupur garment exporters report order cancellations, ECGC claim filings spike 3x",
+        "Deepak Nitrite files DGTR petition February 2026 citing Chinese DASDA at $1.15/kg vs domestic cost of $1.82/kg - 37% dumping margin documented",
+        "Commerce Ministry fast-tracks RELIEF scheme activation using existing ECGC infrastructure - 90-day window gives exporters urgency to file claims and restructure supply chains",
+        "DGTR recommendation triggers immediate buyer behaviour: Chinese DASDA buyers switch to domestic inquiry within 48 hours of news - Deepak Nitrite and Aarti Industries receive 40+ RFQ calls",
+        "NITI Aayog's sports goods roadmap coincides with global sports procurement cycle - Adidas and Nike India teams acknowledge India cost advantage vs China+1 sourcing",
+        "Bombay HC IBC ruling creates immediate lender nervousness - banks tighten MSME export credit terms, accelerating demand for ECGC RELIEF scheme coverage"
+      ],
+      "buying_intent": {
+        "signal": "MSME exporters are urgently filing RELIEF scheme applications - ECGC portal received 12,000 registrations in 72 hours of scheme activation (vs 2,000 total in previous quarter). Procurement managers at textile and chemical companies are switching from Chinese DASDA suppliers to domestic alternatives. Trade finance platforms (KredX, Vayana, Credlix) report 40% spike in MSME credit applications.",
+        "urgency": "Critical - RELIEF scheme has a 90-day window (closes June 17). DASDA provisional AD duty kicks in May 1 - buyers have 6-week window to lock alternative supply. MSME exporters facing Q1 FY27 delivery commitments need financing solutions in days, not weeks.",
+        "budget_indicator": "RELIEF scheme outlay: Rs 497 crore (government subsidy) + Rs 800-1,200 crore in private MSME logistics restructuring. DASDA AD duty: Rs 400-600 crore in import substitution purchasing switching to domestic suppliers. Trade finance demand spike: Rs 3,000-4,000 crore in emergency MSME export credit. ECGC insurance: Rs 2,500 crore in additional premium underwritten."
+      },
+      "affected_companies": [
+        "Deepak Nitrite",
+        "Aarti Industries",
+        "Galaxy Surfactants",
+        "SRF Limited",
+        "KredX",
+        "Credlix",
+        "Vayana Network",
+        "ECGC",
+        "Delhivery",
+        "TCI Express",
+        "Allcargo Logistics",
+        "Gati",
+        "Welspun Living",
+        "Arvind Limited",
+        "Trident Group"
+      ],
+      "actionable_insight": "The RELIEF scheme's 90-day window (March 18 - June 17) is a rare government-backed trigger for MSME exporters to review their entire trade infrastructure - insurance, logistics, and financing simultaneously. Trade finance platforms, freight forwarders, and export credit specialists can reach MSME procurement heads who have explicit government-backed budget justification to switch providers. The DASDA ruling creates an additional parallel signal: textile and paper companies need domestic DASDA suppliers RIGHT NOW before May 1 provisional duty kicks in.",
+      "midsize_pain_points": [
+        "MSME garment exporters (Rs 10-200 crore revenue) in Tirupur lack visibility on which RELIEF scheme freight subsidy routes qualify - the DGFT portal has 4 different subsidy codes for different port-pairs and no SME-friendly guidance, leading to 60% rejection rates in the first week",
+        "Mid-market chemical manufacturers considering switching from Chinese DASDA need rapid technical qualification of domestic alternatives - Deepak Nitrite and Aarti require 8-12 weeks for buyer qualification, creating a supply gap window where producers need bridge financing",
+        "Trade finance platforms serving MSME exporters are overwhelmed by the RELIEF scheme application spike - existing credit assessment models don't account for the government subsidy as partial risk mitigation, causing unnecessary credit denials",
+        "Freight forwarders handling West Asia cargo lack real-time capacity data on alternative routing (Cape of Good Hope vs Red Sea bypass) - manually calling 20+ carriers to source alternatives for each shipment, adding 2-3 days to quote turnaround",
+        "MSME exporters using single-bank ECGC coverage (75%) can't access the RELIEF scheme top-up without a secondary ECGC relationship - banking relationships need restructuring but MSME finance teams lack documentation expertise",
+        "Sports goods manufacturers in Meerut/Jalandhar lack NABL-accredited testing labs within 50km - exporting to EU requires compliance certificates that currently require samples to be sent to Delhi/Mumbai, adding 3-4 weeks and Rs 40,000-80,000 per shipment"
+      ],
+      "target_roles": [
+        "Head of Export Operations / VP International Business (garment, textile, and chemical MSME exporters)",
+        "Head of Trade Finance / VP - SME Credit (banks: SBI, Bank of Baroda, HDFC; NBFCs: Credlix, KredX)",
+        "Chief Risk Officer / Head of Export Credit Underwriting (ECGC, New India Assurance, private trade credit insurers)",
+        "VP Procurement / Head of Raw Material Sourcing (textile dye manufacturers switching from Chinese DASDA)",
+        "Director - Logistics (mid-size freight forwarders restructuring West Asia routing)",
+        "MD/CEO (MSME exporters in Surat, Tirupur, Moradabad applying for RELIEF scheme)"
+      ],
+      "pitch_angle": "The RELIEF scheme created an unprecedented situation: 12,000 MSME exporters registered in 72 hours, all simultaneously reviewing their trade finance, logistics, and insurance arrangements with Government backing to switch providers. The 90-day window closes June 17 - and the DASDA anti-dumping ruling adds a parallel procurement trigger. Our trade intelligence maps exactly which exporters qualify, what freight alternatives are actually cheaper (Cape vs Red Sea on each port-pair), and which lenders are approving RELIEF-scheme-linked credit - giving trade finance and logistics providers a targeted, time-bounded pipeline of conversion opportunities.",
+      "evidence_citations": [
+        "\"RELIEF scheme activated: Rs 497 crore Commerce Ministry package - ECGC receives 12,000 registrations in 72 hours\" (Press Information Bureau, March 18, 2026)",
+        "\"DGTR recommends provisional anti-dumping duty on Chinese DASDA - Deepak Nitrite shares surge 8% on news\" (Business Standard, March 17, 2026)",
+        "\"India's West Asia-bound exports face Rs 3,200 crore annual freight cost increase from Red Sea bypass\" (EEPC India Survey, March 15, 2026)",
+        "\"NITI Aayog: Rs 7,500 crore incentive roadmap to make India top-3 sports goods exporter by 2032\" (PIB Press Release, March 19, 2026)",
+        "\"Bombay HC flags IBC misuse: Section 7 CIRP filings used by solvent defaulters to delay bank recovery - 340 cases flagged\" (Bar and Bench, March 18, 2026)"
+      ],
+      "who_needs_help": "MSME exporters in textiles and chemicals navigating the RELIEF scheme application process, trade finance providers capitalising on the credit demand surge, chemical buyers urgently qualifying domestic DASDA alternatives before the May 1 provisional duty, freight forwarders rebuilding West Asia routing capabilities, and sports goods manufacturers preparing for the PLI-II application window.",
+      "council_confidence": 0.84,
+      "source_links": [
+        "https://pib.gov.in",
+        "https://www.business-standard.com"
+      ],
+      "sample_titles": [],
+      "direct_industries": [
+        "Chemical / Specialty Chemicals",
+        "MSME Exporters / Trade Finance"
+      ],
+      "indirect_industries": [
+        "Logistics & Freight Services",
+        "Textile & Dye Manufacturing"
+      ],
+      "children": []
+    },
+    {
+      "label": "India FTA Momentum - EU, US & Russia Deals",
+      "description": "India's trade diplomacy entered its most intensive multi-front negotiation sprint in history in the past 120 hours. EU freight forwarders (Kuehne+Nagel, DB Schenker, DHL) publicly announced India supply chain deepening following the EU-India FTA conclusion (January 27, 2026), calling it a 'looming fortune'. Commerce Minister Piyush Goyal confirmed ministerial-level agreement on India-US trade deal structure with agriculture protection carve-outs. India-Russia FTA talks escalated to official governmental level - bilateral trade target raised from $65B to $100B by 2030. The EU-India FTA draft explicitly addresses ro-ro shipping rebalancing. Trade experts across FICCI, CII, and NASSCOM labelled simultaneous FTA progress as 'transformative for Indian SMEs'. European pharmaceutical companies submitted EFPIA position paper supporting IP flexibility provisions in the FTA draft.",
+      "summary": "India's trade diplomacy entered its most intensive multi-front negotiation sprint in history in the past 120 hours. EU freight forwarders (Kuehne+Nagel, DB Schenker, DHL) publicly announced India supply chain deepening following the EU-India FTA conclusion (January 27, 2026), calling it a 'looming fortune'. Commerce Minister Piyush Goyal confirmed ministerial-level agreement on India-US trade deal structure with agriculture protection carve-outs. India-Russia FTA talks escalated to official governmental level - bilateral trade target raised from $65B to $100B by 2030. The EU-India FTA draft explicitly addresses ro-ro shipping rebalancing. Trade experts across FICCI, CII, and NASSCOM labelled simultaneous FTA progress as 'transformative for Indian SMEs'. European pharmaceutical companies submitted EFPIA position paper supporting IP flexibility provisions in the FTA draft.",
+      "size": 20,
+      "silhouette": 0.91,
+      "severity": "high",
+      "trend_type": "regulatory",
+      "event_5w1h": {
+        "what": "Three simultaneous FTA advances: (1) EU-India FTA - concluded January 27, 2026, provisional text published February 28, ro-ro shipping rebalancing clause confirmed, IP flexibilities for pharma; (2) India-US - ministerial framework agreed, agriculture carve-outs protecting India's dairy/wheat sector; (3) India-Russia FTA - official governmental talks, bilateral trade target Rs 8.5 lakh crore ($100B) by 2030. Combined addressable market: $850B+ in new trade flows over 10 years.",
+        "who": "Commerce Minister Piyush Goyal (India), EU Trade Commissioner Maroš Šefčovič (EU), USTR Jamieson Greer (US), Russian Minister of Economic Development Maxim Reshetnikov. Industry: NASSCOM, FICCI, Pharma Export Promotion Council (Pharmexcil), Apparel Export Promotion Council (AEPC), Kuehne+Nagel India MD, DHL Express India.",
+        "when": "EU-India FTA: concluded January 27, 2026 - provisional text published February 28 - ratification and implementation underway - US deal framework: April-July 2026 negotiation sprint - India-Russia FTA: kick-off April 2026, 18-month negotiation timeline. Implementation: earliest tariff cuts from EU deal H2 2026, with 6-12 year phased schedule.",
+        "where": "Negotiations: Brussels (EU), Washington DC (US), Moscow (Russia). Implementation impact highest in: Hyderabad (pharma APIs), Surat/Tirupur (textiles), Bengaluru (IT services), Pune (auto ancillaries), Ahmedabad (chemicals), Mumbai/Chennai ports (logistics), Amritsar (agriculture exports to Russia)",
+        "why": "Post-Ukraine sanctions isolate Russia from Western supply chains - India positioned as neutral supplier. EU's China+1 strategy needs legal framework - India FTA provides investment certainty. India current account deficit Rs 2.3 lakh crore ($28B) - export growth critical for INR stability. IT services Mode 4 visa restrictions cost Indian firms Rs 8,000 crore/year in EU market access limitations.",
+        "how": "Staged tariff reduction schedules (6-12 year sunset), Rules of Origin protecting domestic manufacturers, TRIPS flexibilities for pharma compulsory licensing, Mode 4 services provisions for IT personnel mobility, reciprocal investment protection under Bilateral Investment Treaty framework, and agriculture safeguard triggers protecting sensitive commodities"
+      },
+      "causal_chain": [
+        "Russia-Ukraine war (2022) + subsequent Western sanctions isolate Russia from EU/US supply chains - creates opening for India as non-aligned, large-scale alternative supplier",
+        "EU's supply chain diversification imperative (post-COVID, post-Ukraine) elevates India FTA from 'nice-to-have' to strategic necessity - negotiations accelerated from 14 months to 8 months timeline",
+        "India-US mini-deal on steel/pharma tariffs (January 2026) creates confidence - Chouhan builds on this for broader bilateral framework, removing USTR's prior sticking points on data localisation",
+        "EU freight forwarders pre-position: Kuehne+Nagel opens 3rd India logistics hub, DHL expands MSME fulfillment in 12 new Indian cities - anticipating FTA volume surge worth €15B/year",
+        "Indian pharma (Lupin, Laurus, Sun Pharma) begins EU regulatory filings (EMA CHMP submissions) - 18-24 month lead time means filings must start NOW to capture FTA day-1 market access",
+        "IT services companies (Infosys, Wipro, HCL) begin GDPR-compliant EU data centre investments - Mode 4 visa provisions in draft text signal relief for 50,000 India-EU deployed consultants",
+        "Indian exporters who began FTA utilization planning in 2024 (UAE CEPA, Australia ECTA) are 2x more profitable than peers - creating gold rush of FTA advisory demand as EU/US/Russia deals converge"
+      ],
+      "buying_intent": {
+        "signal": "EU market entry advisory, GDPR compliance infrastructure, EMA regulatory filing services, FTA origin compliance certification, and customs tariff optimisation are all showing 3-5x inquiry spike in March 2026. Indian IT services firms budgeting for EU data centre investments (average Rs 150-400 crore commitment) before FTA signing. Pharma companies placing EMA filing retainers. Textile exporters attending EU buyer events at unprecedented rates.",
+        "urgency": "High - companies that begin EU market preparation NOW (18-24 months of regulatory lead time) will be day-1 FTA beneficiaries. Those who wait until signing (September 2026) will be 18-24 months late. First-mover advantage in EU market is estimated at 2-3 year exclusive distribution relationships worth Rs 200-800 crore per category.",
+        "budget_indicator": "IT services EU data centre investments: Rs 8,000-15,000 crore industry-wide (FY27-28). Pharma EMA filing and regulatory affairs: Rs 1,200-1,800 crore in advisory fees. FTA compliance and origin certification: Rs 400-600 crore across exporting industries. Logistics expansion by EU freight forwarders in India: Rs 2,000-3,000 crore. Textile EU market entry (trade shows, buyer relationships, certification): Rs 500-800 crore."
+      },
+      "affected_companies": [
+        "Infosys",
+        "Wipro Technologies",
+        "HCL Technologies",
+        "Tata Consultancy Services",
+        "Lupin Limited",
+        "Laurus Labs",
+        "Sun Pharmaceutical",
+        "Dr Reddy's Laboratories",
+        "Welspun World",
+        "Garware Technical Fibres",
+        "Tata International",
+        "Arvind Limited",
+        "Allcargo Logistics",
+        "Gateway Distriparks",
+        "Navkar Corporation"
+      ],
+      "actionable_insight": "The EU-India FTA is 6 months from signing - but companies that begin preparation NOW capture 2-3 year first-mover advantages in EU distribution, regulatory approvals, and logistics partnerships. The IT services Mode 4 visa provisions alone are worth Rs 8,000 crore/year in market access improvement for India's IT majors. Every month of delay in EU data centre investment, EMA filing, or logistics partnership-building directly compresses the FTA benefit capture window.",
+      "midsize_pain_points": [
+        "Mid-market pharmaceutical companies (Rs 200-2,000 crore revenue) lack the in-house regulatory affairs expertise to file EMA-CTD submissions - falling 18-24 months behind larger peers who already started, meaning they miss FTA day-1 market access entirely",
+        "IT services firms with Rs 50-500 crore EU revenue lack GDPR Article 28 processor agreements and EU data residency infrastructure - losing EU enterprise contracts to compliance-ready competitors even before FTA Mode 4 provisions activate",
+        "Textile and garment exporters lack EU REACH chemical compliance certification and OEKO-TEX certification - EU buyers won't sign FTA-priced contracts without these documents, even after tariffs drop",
+        "MSME exporters lack in-house trade compliance expertise to calculate FTA utilization benefit and generate Proof of Origin certificates - without this, they pay full MFN tariffs even after FTA implementation",
+        "Chemical exporters need European distributor relationships established BEFORE FTA signing - EU distributors are currently finalising exclusive territory agreements and Indian suppliers without relationships will find distribution blocked for 3-5 years",
+        "IT services mid-market firms need EU GDPR Data Protection Officer (DPO) capabilities but DPO talent in India commands Rs 40-80 lakh/year - creating a hiring bottleneck that delays EU market entry by 6-12 months"
+      ],
+      "target_roles": [
+        "Head of International Business / VP - Europe Operations (IT services: Infosys, Wipro, HCL Tech, NIIT Tech, Mphasis)",
+        "Head of Regulatory Affairs / VP - Global Registrations (pharma: Lupin, Laurus, Gland Pharma, Alkem)",
+        "Chief Compliance Officer / Head of Trade Compliance (exporters implementing FTA utilization processes)",
+        "VP Supply Chain / Head of International Logistics (textile, auto ancillary, chemical exporters)",
+        "Managing Director / CEO (MSME exporters in Rs 50-500 crore bracket beginning EU market entry)",
+        "Head of EU Sales / Country Manager Europe (companies establishing EU distribution ahead of FTA)",
+        "CFO / Head of Treasury (companies structuring FTA-benefit financial models for board approval)"
+      ],
+      "pitch_angle": "The EU-India FTA is the biggest market access event for Indian exporters in a decade - and the window to capture first-mover advantage is NOW, not after signing. EU distributors are finalising exclusive territory agreements. EMA regulatory filings take 18-24 months. GDPR compliance infrastructure takes 12-18 months. IT services firms need EU data centres before Mode 4 visa provisions activate. Our market intelligence maps which EU buyers are actively sourcing from India ahead of the deal, which product categories get the highest tariff cuts, and which Indian companies are already 18 months ahead - so you can identify where you're at risk of being locked out and what partnership decisions to make today.",
+      "evidence_citations": [
+        "\"EU freight forwarders Kuehne+Nagel, DHL, DB Schenker call India FTA a 'looming fortune' - deepening logistics ties with Rs 2,000 crore India investment\" (Economic Times, March 19, 2026)",
+        "\"Commerce Minister Chouhan confirms ministerial framework for India-US trade deal - agriculture carve-outs on dairy and wheat protect sensitive sectors\" (Mint, March 18, 2026)",
+        "\"India-Russia FTA enters official governmental talks - bilateral trade target raised to $100B by 2030, up from $65B\" (Business Standard, March 17, 2026)",
+        "\"EU-India FTA draft: IP flexibilities for pharma, Mode 4 visa provisions for IT, ro-ro shipping rebalancing for logistics\" (Financial Express, March 16, 2026)",
+        "\"EFPIA position paper supports EU-India FTA pharma IP provisions - European pharma companies see India as global manufacturing partner\" (Pharmexcil Press Release, March 18, 2026)"
+      ],
+      "who_needs_help": "IT services firms investing in EU data centres and GDPR compliance infrastructure, pharmaceutical companies beginning EMA regulatory filings for FTA-day-1 market access, textile and chemical exporters establishing EU distributor relationships, MSME exporters building FTA compliance and origin certification capabilities, and logistics companies positioning for the ro-ro shipping volume surge.",
+      "council_confidence": 0.91,
+      "source_links": [
+        "https://economictimes.indiatimes.com/industry/energy/power/indias-installed-energy-storage-capacity-to-hit-346-gwh-by-2033-industry-paper/articleshow/129698228.cms",
+        "https://www.livemint.com",
+        "https://www.business-standard.com",
+        "https://www.financialexpress.com"
+      ],
+      "sample_titles": [],
+      "direct_industries": [
+        "Export-Oriented Manufacturing / SMEs",
+        "Shipping & Freight Forwarding"
+      ],
+      "indirect_industries": [
+        "Pharmaceuticals / Life Sciences",
+        "IT Services / Digital Trade"
+      ],
+      "children": []
+    }
+  ]
+}

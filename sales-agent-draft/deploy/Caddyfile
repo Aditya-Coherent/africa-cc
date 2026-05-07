@@ -1,0 +1,79 @@
+# CoherentConnect — Caddy reverse proxy
+# {$DOMAIN} and {$ACME_EMAIL} from deploy/.env (used by docker-compose for Caddy)
+
+{
+    email {$ACME_EMAIL}
+}
+
+www.{$DOMAIN} {
+    redir https://{$DOMAIN}{uri} 308
+}
+
+# Public backup URL (same Elastic IP; must match A record in DNS to this host).
+# Canonical sslip for an IP is: octets with dashes + .sslip.io (see {$SSLIP_HOST} in deploy/.env)
+{$DOMAIN}, {$SSLIP_HOST} {
+    encode zstd gzip
+
+    header {
+        Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+        X-Content-Type-Options "nosniff"
+        Referrer-Policy "strict-origin-when-cross-origin"
+        -Server
+    }
+
+    # route blocks are evaluated strictly in order — no ambiguity.
+    route {
+        # Legacy backend health alias
+        handle /backend-health {
+            rewrite * /health
+            reverse_proxy backend:8000
+        }
+
+        # FastAPI-owned paths — go directly to backend, bypassing Next.js.
+        # ONLY these specific prefixes; all other /api/* stay with Next.js.
+        #
+        # /api/v1/*        — all REST endpoints (auth, billing, pipeline, etc.)
+        # /api/desktop/*   — desktop client PAT Bearer auth (schedule, reply, etc.)
+        # /health          — FastAPI health check
+        #
+        # Next.js API routes that stay with the frontend:
+        #   /api/proxy/*          — server-side proxy (adds auth headers)
+        #   /api/health           — Next.js health check
+        #   /api/auth/*           — email-login, refresh-session, resend-verification
+        #   /api/email/callback   — Nylas OAuth callback
+        #   /api/resolve-url      — URL resolver utility
+
+        handle /api/v1/* {
+            reverse_proxy backend:8000 {
+                header_up X-Real-IP {remote_host}
+                header_up X-Forwarded-For {remote_host}
+                header_up X-Forwarded-Proto {scheme}
+                header_up X-Forwarded-Host {host}
+            }
+        }
+
+        handle /api/desktop/* {
+            reverse_proxy backend:8000 {
+                header_up X-Real-IP {remote_host}
+                header_up X-Forwarded-For {remote_host}
+                header_up X-Forwarded-Proto {scheme}
+                header_up X-Forwarded-Host {host}
+            }
+        }
+
+        handle /health {
+            reverse_proxy backend:8000
+        }
+
+        # Everything else (including all other /api/* Next.js routes) → frontend
+        handle {
+            reverse_proxy frontend:3000 {
+                flush_interval -1
+                header_up X-Real-IP {remote_host}
+                header_up X-Forwarded-For {remote_host}
+                header_up X-Forwarded-Proto {scheme}
+                header_up X-Forwarded-Host {host}
+            }
+        }
+    }
+}

@@ -1,0 +1,1433 @@
+2026-04-29 18:45:52,089 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 18:45:52,091 INFO desktop_v2.outlook: send_email: sent to mohit.saboo@nxtbloc.in
+2026-04-29 18:45:52,223 INFO desktop_v2.scheduler: [SENT] mohit.saboo@nxtbloc.in — BigBloc Construction Ltd
+2026-04-29 18:48:07,785 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 18:48:07,785 INFO desktop_v2.outlook: send_email: sent to bibin.nambiar@nxtbloc.in
+2026-04-29 18:48:07,957 INFO desktop_v2.scheduler: [SENT] bibin.nambiar@nxtbloc.in — BigBloc Construction Ltd
+2026-04-29 18:51:17,440 INFO desktop_v2.outlook: send_email: sent to kushal.shenavi@infra.market
+2026-04-29 18:51:17,557 INFO desktop_v2.scheduler: [SENT] kushal.shenavi@infra.market — Infra.Market
+2026-04-29 18:52:18,743 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 18:52:18,743 INFO desktop_v2.outlook: send_email: sent to krishanu.goswami@infra.market
+2026-04-29 18:52:20,934 INFO desktop_v2.scheduler: [SENT] krishanu.goswami@infra.market — Infra.Market
+2026-04-29 18:55:12,555 INFO desktop_v2.outlook: send_email: sent to souvik.sengupta@infra.market
+2026-04-29 18:55:12,680 INFO desktop_v2.scheduler: [SENT] souvik.sengupta@infra.market — Infra.Market
+2026-04-29 18:56:49,770 INFO desktop_v2.outlook: send_email: sent to aaditya.sharda@infra.market
+2026-04-29 18:56:49,967 INFO desktop_v2.scheduler: [SENT] aaditya.sharda@infra.market — Infra.Market
+2026-04-29 18:58:37,364 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 18:58:37,364 INFO desktop_v2.outlook: send_email: sent to gautam.pal@infra.market
+2026-04-29 18:58:37,511 INFO desktop_v2.scheduler: [SENT] gautam.pal@infra.market — Infra.Market
+2026-04-29 19:00:14,867 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 19:00:14,867 INFO desktop_v2.outlook: send_email: sent to naveen.kumar@infra.market
+2026-04-29 19:00:15,003 INFO desktop_v2.scheduler: [SENT] naveen.kumar@infra.market — Infra.Market
+2026-04-29 19:02:23,135 INFO desktop_v2.outlook: send_email: sent to ajay.bhat@infra.market
+2026-04-29 19:02:23,247 INFO desktop_v2.scheduler: [SENT] ajay.bhat@infra.market — Infra.Market
+2026-04-29 19:03:50,220 INFO desktop_v2.outlook: send_email: sent to nitin.dubey@infra.market
+2026-04-29 19:03:50,443 INFO desktop_v2.scheduler: [SENT] nitin.dubey@infra.market — Infra.Market
+2026-04-29 19:05:22,833 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 19:05:22,835 INFO desktop_v2.outlook: send_email: sent to krishna.limkar@infra.market
+2026-04-29 19:05:22,979 INFO desktop_v2.scheduler: [SENT] krishna.limkar@infra.market — Infra.Market
+2026-04-29 19:08:13,157 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 19:08:13,159 INFO desktop_v2.outlook: send_email: sent to oinala.karunakar@infra.market
+2026-04-29 19:08:13,302 INFO desktop_v2.scheduler: [SENT] oinala.karunakar@infra.market — Infra.Market
+2026-04-29 19:14:06,963 INFO desktop_v2.outlook: send_email: sent to vikrantsinh.gaikwad@infra.market
+2026-04-29 19:14:07,136 INFO desktop_v2.scheduler: [SENT] vikrantsinh.gaikwad@infra.market — Infra.Market
+2026-04-29 19:19:14,644 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 19:19:14,644 INFO desktop_v2.outlook: send_email: sent to akhilesh.singh@infra.market
+2026-04-29 19:19:14,768 INFO desktop_v2.scheduler: [SENT] akhilesh.singh@infra.market — Infra.Market
+2026-04-29 19:21:22,447 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 19:21:22,451 INFO desktop_v2.outlook: send_email: sent to sumit.agnihotri@infra.market
+2026-04-29 19:21:22,589 INFO desktop_v2.scheduler: [SENT] sumit.agnihotri@infra.market — Infra.Market
+2026-04-29 19:28:58,727 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 19:28:58,727 INFO desktop_v2.outlook: send_email: sent to shraddhanjali.s@infra.market
+2026-04-29 19:28:58,818 INFO desktop_v2.scheduler: [SENT] shraddhanjali.s@infra.market — Infra.Market
+2026-04-29 19:29:55,167 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 19:29:55,169 INFO desktop_v2.outlook: send_email: sent to kalsi@lntecc.com
+2026-04-29 19:29:55,315 INFO desktop_v2.scheduler: [SENT] kalsi@lntecc.com — L&T Construction
+2026-04-29 19:32:54,470 WARNING desktop_v2.api: schedule/next error: timed out
+2026-04-29 19:34:49,065 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 19:34:49,065 INFO desktop_v2.outlook: send_email: sent to arunpv@lntecc.com
+2026-04-29 19:34:49,326 INFO desktop_v2.scheduler: [SENT] arunpv@lntecc.com — L&T Construction
+2026-04-29 19:40:19,072 INFO desktop_v2.outlook: send_email: sent to hchowdhury@call-lt.com
+2026-04-29 19:40:19,313 INFO desktop_v2.scheduler: [SENT] hchowdhury@call-lt.com — L&T Construction
+2026-04-29 19:43:45,132 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 19:43:45,132 INFO desktop_v2.outlook: send_email: sent to logan.thomas@marquette.edu
+2026-04-29 19:43:45,265 INFO desktop_v2.scheduler: [SENT] logan.thomas@marquette.edu — L&T Construction
+2026-04-29 19:44:46,715 INFO desktop_v2.outlook: send_email: sent to sahil.taraiya@jindalstainless.com
+2026-04-29 19:44:46,840 INFO desktop_v2.scheduler: [SENT] sahil.taraiya@jindalstainless.com — Jindal Stainless
+2026-04-29 19:49:34,495 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 19:49:34,495 INFO desktop_v2.outlook: send_email: sent to subash.b@jindalstainless.com
+2026-04-29 19:49:34,664 INFO desktop_v2.scheduler: [SENT] subash.b@jindalstainless.com — Jindal Stainless
+2026-04-29 19:52:54,728 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 19:52:54,730 INFO desktop_v2.outlook: send_email: sent to sanjay.m@jindalstainless.com
+2026-04-29 19:52:54,846 INFO desktop_v2.scheduler: [SENT] sanjay.m@jindalstainless.com — Jindal Stainless
+2026-04-29 20:00:58,657 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:00:58,658 INFO desktop_v2.outlook: send_email: sent to piyush.varshney@jindalstainless.com
+2026-04-29 20:00:58,831 INFO desktop_v2.scheduler: [SENT] piyush.varshney@jindalstainless.com — Jindal Stainless
+2026-04-29 20:04:29,254 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:04:29,255 INFO desktop_v2.outlook: send_email: sent to kkb@jindalstainless.com
+2026-04-29 20:04:29,368 INFO desktop_v2.scheduler: [SENT] kkb@jindalstainless.com — Jindal Stainless
+2026-04-29 20:08:55,640 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:08:55,640 INFO desktop_v2.outlook: send_email: sent to navneet@jindalstainless.com
+2026-04-29 20:08:55,771 INFO desktop_v2.scheduler: [SENT] navneet@jindalstainless.com — Jindal Stainless
+2026-04-29 20:11:13,838 INFO desktop_v2.outlook: send_email: sent to sushil.baveja@jindalstainless.com
+2026-04-29 20:11:13,956 INFO desktop_v2.scheduler: [SENT] sushil.baveja@jindalstainless.com — Jindal Stainless
+2026-04-29 20:12:40,839 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:12:40,839 INFO desktop_v2.outlook: send_email: sent to sharad.mishra@jindalstainless.com
+2026-04-29 20:12:40,991 INFO desktop_v2.scheduler: [SENT] sharad.mishra@jindalstainless.com — Jindal Stainless
+2026-04-29 20:15:40,500 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:15:40,500 INFO desktop_v2.outlook: send_email: sent to tarun.khulbe@jindalstainless.com
+2026-04-29 20:15:40,633 INFO desktop_v2.scheduler: [SENT] tarun.khulbe@jindalstainless.com — Jindal Stainless
+2026-04-29 20:17:54,228 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:17:54,228 INFO desktop_v2.outlook: send_email: sent to rattanjindal@jindalstainless.com
+2026-04-29 20:17:54,385 INFO desktop_v2.scheduler: [SENT] rattanjindal@jindalstainless.com — Jindal Stainless
+2026-04-29 20:20:23,374 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:20:23,374 INFO desktop_v2.outlook: send_email: sent to abhyudayj@jindalstainless.com
+2026-04-29 20:20:23,516 INFO desktop_v2.scheduler: [SENT] abhyudayj@jindalstainless.com — Jindal Stainless
+2026-04-29 20:26:58,705 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:26:58,705 INFO desktop_v2.outlook: send_email: sent to jsood@jshl.in
+2026-04-29 20:26:58,860 INFO desktop_v2.scheduler: [SENT] jsood@jshl.in — Jindal Stainless
+2026-04-29 20:28:00,140 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:28:00,140 INFO desktop_v2.outlook: send_email: sent to dilip.oommen@amns.in
+2026-04-29 20:28:00,270 INFO desktop_v2.scheduler: [SENT] dilip.oommen@amns.in — AM/NS India
+2026-04-29 20:29:01,837 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:29:01,837 INFO desktop_v2.outlook: send_email: sent to swall@powerplaybrands.com
+2026-04-29 20:29:01,941 INFO desktop_v2.scheduler: [SENT] swall@powerplaybrands.com — Powerplay
+2026-04-29 20:31:25,682 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:31:25,682 INFO desktop_v2.outlook: send_email: sent to souvik@getpowerplay.in
+2026-04-29 20:31:25,806 INFO desktop_v2.scheduler: [SENT] souvik@getpowerplay.in — Powerplay
+2026-04-29 20:33:39,264 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:33:39,280 INFO desktop_v2.outlook: send_email: sent to karan.chauhan@aidash.com
+2026-04-29 20:33:39,420 INFO desktop_v2.scheduler: [SENT] karan.chauhan@aidash.com — Powerplay
+2026-04-29 20:37:25,912 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:37:25,912 INFO desktop_v2.outlook: send_email: sent to sumeet@getpowerplay.in
+2026-04-29 20:37:26,015 INFO desktop_v2.scheduler: [SENT] sumeet@getpowerplay.in — Powerplay
+2026-04-29 20:40:46,310 INFO desktop_v2.outlook: send_email: sent to shubham@getpowerplay.in
+2026-04-29 20:40:46,421 INFO desktop_v2.scheduler: [SENT] shubham@getpowerplay.in — Powerplay
+2026-04-29 20:45:59,333 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-29 20:45:59,333 INFO desktop_v2.outlook: send_email: sent to manish@getpowerplay.in
+2026-04-29 20:45:59,478 INFO desktop_v2.scheduler: [SENT] manish@getpowerplay.in — Powerplay
+2026-04-29 21:26:44,655 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 11:49:07,244 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 11:49:20,741 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-30 11:49:20,741 INFO desktop_v2.outlook: send_email: sent to kumar@getpowerplay.in
+2026-04-30 11:49:20,936 INFO desktop_v2.scheduler: [SENT] kumar@getpowerplay.in — Powerplay
+2026-04-30 11:49:26,989 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-30 11:49:26,990 INFO desktop_v2.outlook: send_email: sent to ankita@alignaura.in
+2026-04-30 11:49:27,180 INFO desktop_v2.scheduler: [SENT] ankita@alignaura.in — Powerplay
+2026-04-30 11:49:32,207 WARNING desktop_v2.outlook: send_email: 1 message(s) still in Outbox after SendAndReceive
+2026-04-30 11:49:32,207 INFO desktop_v2.outlook: send_email: sent to jitendra.d@kuludesserts.com
+2026-04-30 11:49:32,371 INFO desktop_v2.scheduler: [SENT] jitendra.d@kuludesserts.com — Powerplay
+2026-04-30 12:18:57,834 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:04:07,489 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:04:12,505 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:04:17,538 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:04:22,565 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:04:27,591 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:04:32,607 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:04:37,624 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:04:42,668 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:04:47,686 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:04:52,715 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:04:57,737 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:02,746 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:07,778 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:12,800 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:17,813 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:22,847 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:27,869 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:32,884 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:37,914 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:42,926 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:47,940 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:52,960 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:05:57,978 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:03,013 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:08,050 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:13,081 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:18,101 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:23,125 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:28,145 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:33,172 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:38,202 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:43,212 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:48,240 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:53,252 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:06:58,268 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:03,289 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:08,312 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:13,324 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:18,348 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:23,361 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:28,382 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:33,418 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:38,428 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:43,444 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:48,461 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:53,494 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:07:58,534 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:08:03,554 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:08:08,590 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:08:13,609 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:08:18,625 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:08:23,652 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 13:08:30,696 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:08:37,757 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:08:44,812 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:08:51,866 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:08:58,932 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:09:05,983 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:09:13,028 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:09:20,072 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:09:27,119 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:09:34,172 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:09:41,244 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:09:48,276 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:09:55,329 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:10:02,381 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:10:09,411 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:10:16,469 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:10:23,511 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:10:30,562 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:10:37,586 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:10:44,607 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:10:51,658 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:10:58,705 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:11:05,761 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:11:12,806 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:11:19,865 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:11:26,927 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:11:33,999 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:11:41,044 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:11:48,092 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:11:55,147 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:12:02,198 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:12:09,262 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:12:16,324 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:12:23,366 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:12:30,414 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:12:37,461 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:12:44,519 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:12:51,552 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:12:58,601 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:13:05,636 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:13:12,673 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:13:19,716 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:13:26,760 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:13:33,825 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:13:40,873 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:13:47,907 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:13:54,944 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:14:01,988 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:14:09,038 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:14:16,101 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:14:23,133 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:14:30,176 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:14:37,208 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:14:44,244 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:14:51,293 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:14:58,351 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:15:05,400 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:15:12,447 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:15:19,511 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:15:26,563 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:15:33,603 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:15:40,629 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:15:47,675 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:15:54,701 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:16:01,740 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:16:08,785 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:16:15,852 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:16:22,883 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:16:29,940 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:16:36,972 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:16:43,994 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:16:51,026 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:16:58,061 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:17:05,100 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:17:12,159 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:17:19,203 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:17:26,234 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:17:33,274 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:17:40,321 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:17:47,370 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 13:17:54,415 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 15:08:35,983 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 15:08:38,010 WARNING desktop_v2.api: get_tracked_items failed: Cannot reach backend: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-04-30 15:08:43,023 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 15:08:50,087 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 15:08:57,137 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 15:09:04,170 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 15:09:11,217 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 15:09:18,254 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 15:09:25,309 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 15:09:32,369 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 15:09:57,945 WARNING desktop_v2.api: schedule/next HTTP 401
+2026-04-30 15:10:03,010 WARNING desktop_v2.api: schedule/next HTTP 401
+2026-04-30 15:15:21,470 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 15:15:44,558 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (110 tracked items)
+2026-04-30 15:15:44,621 INFO desktop_v2.outlook: poll_inbox: reply detected from vivek.nair@travelfoodservices.com (item ced032ad-adfe-45cb-b62e-312b5153249e)
+2026-04-30 15:15:44,734 INFO desktop_v2.scheduler: [INBOX] Reported 1 reply/replies to backend
+2026-04-30 15:18:42,164 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:20:47,994 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:23:43,312 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:25:49,094 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:28:44,487 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:30:50,651 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:33:45,620 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:35:51,995 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:38:47,135 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:40:53,273 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:43:49,202 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:45:54,799 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:48:50,937 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:50:56,205 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:52:04,367 WARNING desktop_v2.api: schedule/next error: timed out
+2026-04-30 15:52:07,394 WARNING desktop_v2.api: schedule/next error: timed out
+2026-04-30 15:53:52,572 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:54:22,713 WARNING desktop_v2.api: schedule/next error: timed out
+2026-04-30 15:55:19,432 WARNING desktop_v2.api: schedule/next error: timed out
+2026-04-30 15:55:19,707 WARNING desktop_v2.api: schedule/next error: timed out
+2026-04-30 15:55:57,923 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 15:58:58,510 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 16:01:03,765 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 16:04:00,776 WARNING desktop_v2.api: schedule/next error: timed out
+2026-04-30 16:04:03,953 WARNING desktop_v2.api: schedule/next error: timed out
+2026-04-30 16:04:15,784 WARNING desktop_v2.api: schedule/next error: timed out
+2026-04-30 16:04:15,800 WARNING desktop_v2.api: get_tracked_items failed: timed out
+2026-04-30 16:04:18,974 WARNING desktop_v2.api: schedule/next error: timed out
+2026-04-30 16:04:20,813 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:24,001 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:25,840 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:29,012 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:30,879 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:34,051 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:35,892 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:39,072 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:40,914 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:44,101 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:45,942 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:49,135 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:50,965 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:54,171 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:55,996 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:04:59,198 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:01,012 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:04,227 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:06,035 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:09,268 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:11,065 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:14,297 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:16,110 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:19,337 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:21,136 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:24,356 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:26,164 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:29,395 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:31,189 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:34,426 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:36,222 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:39,461 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:41,259 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:44,490 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:46,295 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:49,521 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:51,334 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:54,560 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:56,366 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:05:59,586 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:01,391 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:04,603 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:04,627 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 16:06:06,415 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:09,637 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:11,442 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:14,663 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:16,466 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:19,680 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:21,503 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:24,702 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:26,521 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:29,731 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:31,556 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:34,738 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:36,591 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:39,764 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:41,617 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:44,803 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:46,645 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:49,845 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:51,674 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:54,870 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:56,698 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:06:59,908 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:01,722 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:04,930 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:06,747 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:09,969 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:11,784 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:14,986 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:16,823 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:20,015 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:21,850 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:25,044 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:26,883 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:30,080 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:31,911 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:35,106 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:36,923 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:40,139 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:41,949 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:45,177 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:46,988 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:50,199 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:52,017 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:55,231 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:07:57,052 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:00,256 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:02,075 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:05,306 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:07,103 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:10,337 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:12,138 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:15,378 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:17,157 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:20,407 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:22,178 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:25,445 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:27,199 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:30,475 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:32,215 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:35,508 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:37,261 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:40,533 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:42,280 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:45,547 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:47,315 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:50,575 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:52,348 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:55,604 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:08:57,383 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:00,631 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:02,400 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:02,431 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 16:09:05,664 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:07,424 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:10,689 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:12,455 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:15,709 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:17,479 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:20,746 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:22,498 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:25,778 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:27,508 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:30,810 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:32,521 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:35,840 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:37,552 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:40,864 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:42,581 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:45,894 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:47,616 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:50,925 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:52,653 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:55,961 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:09:57,682 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:00,992 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:02,698 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:06,029 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:07,736 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:11,074 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:12,771 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:16,105 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:17,791 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:21,136 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:22,813 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:26,164 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:27,846 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:31,199 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:32,878 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:36,222 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:37,907 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:41,265 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:42,933 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:46,296 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:47,972 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:51,335 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:53,003 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:56,366 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:10:58,020 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:01,402 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:03,044 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:06,423 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:06,439 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 16:11:08,064 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:11,453 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:13,090 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:16,492 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:18,123 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:21,522 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:23,150 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:26,561 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:28,177 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:31,570 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:33,188 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:36,600 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:38,222 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:41,638 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:43,258 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:46,656 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:48,286 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:51,680 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:53,305 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:56,715 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:11:58,349 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:01,737 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:03,373 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:06,762 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:08,402 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:11,801 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:13,417 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:16,842 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:18,447 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:21,867 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:23,479 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:26,904 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:28,507 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:31,941 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:33,528 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:36,968 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:38,555 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:42,001 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:43,586 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:47,028 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:48,596 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:52,066 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:53,621 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:57,090 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:12:58,648 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:02,114 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:03,688 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:07,134 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:08,721 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:12,173 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:13,752 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:17,194 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:18,776 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:22,231 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:23,809 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:27,266 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:28,844 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:32,295 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:33,873 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:37,317 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:38,900 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:42,351 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:43,934 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:47,390 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:48,966 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:52,428 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:54,001 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:57,451 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:13:59,019 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:02,455 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:04,032 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:04,064 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 16:14:07,490 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:09,063 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:12,538 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:14,102 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:17,557 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:19,140 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:22,585 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:24,158 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:27,616 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:29,181 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:32,643 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:34,207 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:37,680 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:39,239 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:42,708 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:44,274 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:47,729 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:49,295 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:52,764 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:54,305 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:57,797 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:14:59,337 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:02,823 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:04,366 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:07,844 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:09,394 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:12,862 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:14,424 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:17,897 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:19,434 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:22,930 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:24,470 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:27,951 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:29,504 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:32,969 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:34,537 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:38,005 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:39,577 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:43,028 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:44,610 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:48,054 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:49,635 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:53,084 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:54,674 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:58,101 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:15:59,708 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:03,115 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:04,737 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:08,153 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:08,169 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 16:16:09,765 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:13,192 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:14,798 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:18,229 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:19,828 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:23,255 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:24,865 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:28,290 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:29,910 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:33,325 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:34,934 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:38,351 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:39,962 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:43,363 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:44,989 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:48,396 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:50,027 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:53,430 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:55,054 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:16:58,435 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:00,075 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:03,464 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:05,096 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:08,504 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:10,122 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:13,529 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:15,153 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:18,562 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:20,176 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:23,595 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:25,210 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:28,640 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:30,225 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:33,666 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:35,255 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:38,701 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:40,291 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:43,742 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:45,308 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:48,767 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:50,346 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:53,785 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:55,376 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:17:58,820 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:00,401 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:03,856 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:05,427 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:08,896 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:10,449 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:13,904 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:15,469 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:18,933 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:20,501 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:23,969 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:25,538 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:28,997 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:30,568 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:34,030 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:35,605 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:39,043 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:40,621 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:44,062 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:45,643 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:49,115 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:50,657 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:54,155 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:55,710 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:18:59,186 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:00,737 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:04,217 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:05,763 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:05,811 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 16:19:09,262 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:10,787 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:14,292 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:15,814 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:19,324 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:20,849 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:24,373 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:25,866 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:29,407 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:30,901 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:34,437 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:35,913 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:39,458 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:40,947 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:44,499 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:45,971 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:49,522 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:51,010 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:54,549 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:56,033 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:19:59,574 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:01,055 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:04,607 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:06,086 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:09,641 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:11,110 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:14,676 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:16,144 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:19,705 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:21,174 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:24,749 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:26,206 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:29,778 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:31,227 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:34,806 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:36,256 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:39,838 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:41,275 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:44,861 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:46,313 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:49,895 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:51,347 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:54,931 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:56,384 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:20:59,964 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:01,413 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:05,003 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:06,438 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:10,037 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:10,082 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 16:21:11,467 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:15,063 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:16,510 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:20,085 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:21,549 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:25,129 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:26,574 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:30,165 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:31,606 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:35,196 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:36,626 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:40,219 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:41,651 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:45,252 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:46,674 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:50,262 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:51,699 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:55,300 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:21:56,713 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:00,334 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:01,756 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:05,358 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:06,789 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:10,383 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:11,816 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:15,408 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:16,857 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:20,429 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:21,881 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:25,471 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:26,914 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:30,501 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:31,945 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:35,539 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:36,989 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:40,559 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:42,028 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:45,583 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:47,073 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:50,605 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:52,104 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:55,642 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:22:57,123 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:00,674 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:02,151 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:05,715 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:07,184 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:10,754 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:12,205 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:15,777 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:17,236 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:20,812 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:22,270 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:25,853 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:27,301 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:30,885 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:32,332 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:35,922 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:37,369 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:40,956 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:42,405 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:45,986 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:47,431 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:51,022 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:52,459 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:56,051 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:23:57,482 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:01,069 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:02,502 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:06,087 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:07,526 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:07,578 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 16:24:11,124 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:12,556 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:16,147 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:17,594 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:21,175 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:22,638 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:26,226 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:27,660 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:31,258 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:32,694 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:36,298 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:37,735 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:41,319 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:42,758 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:46,351 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:47,776 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:51,372 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:52,810 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:56,437 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:24:57,861 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:01,461 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:02,890 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:06,466 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:07,923 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:11,517 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:12,960 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:16,558 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:17,995 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:21,584 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:23,026 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:26,639 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:28,054 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:31,664 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:33,103 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:36,697 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:38,130 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:41,731 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:43,164 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:46,763 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:48,203 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:51,815 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:53,232 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:56,856 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:25:58,255 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:01,894 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:03,283 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:06,938 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:08,316 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:11,956 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:12,004 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 16:26:13,350 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:16,982 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:18,378 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:22,018 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:23,440 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:27,054 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:28,482 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:32,072 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:33,528 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:37,096 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:38,577 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:42,128 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:43,611 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:47,165 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:48,653 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:52,190 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:53,675 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:57,229 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:26:58,698 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:02,252 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:03,725 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:07,288 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:08,753 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:12,338 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:13,775 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:17,375 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:18,808 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:22,409 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:23,827 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:27,445 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:28,862 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:32,483 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:33,906 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:37,511 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:38,938 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:42,550 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:43,971 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:47,573 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:49,013 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:52,599 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:54,035 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:57,636 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:27:59,068 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:02,679 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:04,089 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:07,705 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:09,121 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:12,742 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:14,170 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:17,771 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:19,200 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:22,809 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:24,226 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:27,841 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:29,258 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:32,881 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:34,295 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:37,908 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:39,344 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:42,941 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:44,397 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:47,984 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:49,428 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:53,013 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:54,455 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:58,073 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:28:59,475 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:03,097 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:04,501 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:08,129 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:09,531 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:09,580 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 16:29:13,164 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:14,562 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:18,191 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:19,602 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:23,230 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:24,642 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:28,285 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:29,660 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:33,321 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:34,693 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:38,354 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:39,724 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:43,390 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:44,750 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:48,425 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:49,780 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:53,475 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:54,826 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:58,506 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:29:59,872 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:03,533 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:04,908 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:08,564 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:09,933 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:13,601 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:14,953 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:18,619 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:19,980 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:23,666 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:25,011 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:28,695 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:30,023 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:33,717 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:35,048 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 16:30:48,736 WARNING desktop_v2.api: schedule/next error: timed out
+2026-04-30 16:31:14,352 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 16:34:14,028 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 16:39:15,502 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 16:44:15,949 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (109 tracked items)
+2026-04-30 16:49:20,829 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-04-30 16:54:21,499 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-04-30 16:59:25,099 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-04-30 17:04:25,615 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-04-30 17:10:26,417 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:10:26,461 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 17:21:24,888 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:21:24,968 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 17:21:29,921 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:21:34,933 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:21:39,963 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:21:45,011 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:21:50,043 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:21:55,071 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:22:00,108 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:22:05,143 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:22:10,308 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:25:43,333 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:43:50,745 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:43:50,937 WARNING desktop_v2.api: get_tracked_items failed: HTTP 500: Internal server error
+2026-04-30 17:43:55,880 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:00,889 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:05,899 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:10,924 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:15,950 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:20,961 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:25,984 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:30,996 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:36,010 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:41,052 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:46,080 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:51,091 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:44:56,123 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:45:01,158 WARNING desktop_v2.api: schedule/next HTTP 500
+2026-04-30 17:48:53,537 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-04-30 17:53:54,933 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-04-30 17:58:55,170 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-04-30 18:03:14,199 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-04-30 18:08:19,902 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-04-30 18:10:28,206 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:10:30,254 WARNING desktop_v2.api: get_tracked_items failed: Cannot reach backend: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-04-30 18:10:35,249 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:10:42,282 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:10:49,317 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:10:56,360 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:11:03,398 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:11:04,628 INFO desktop_v2.graph: graph: login successful
+2026-04-30 18:11:11,409 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:11:18,477 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:11:25,505 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:11:29,423 INFO desktop_v2.graph: graph: logged out, token cache cleared
+2026-04-30 18:11:32,808 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:11:39,871 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:11:46,927 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:11:53,970 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:12:01,011 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:12:08,037 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:12:15,090 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:12:22,130 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:12:29,184 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:12:36,232 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:12:43,275 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:12:50,316 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:12:57,369 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:13:04,428 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:13:11,476 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:13:18,517 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:13:25,546 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:13:32,578 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:13:39,623 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:13:46,662 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:13:53,729 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:14:00,769 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:14:07,805 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:14:14,839 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:14:21,868 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:14:28,905 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:14:35,937 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:14:42,998 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:14:50,044 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:14:57,091 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:15:04,136 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:15:11,164 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:15:18,207 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:15:25,236 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:15:32,272 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:15:34,308 WARNING desktop_v2.api: get_tracked_items failed: Cannot reach backend: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-04-30 18:15:39,309 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:15:46,394 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:15:53,435 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:16:00,479 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:16:07,533 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:16:14,592 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:16:21,627 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:16:28,654 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:16:35,681 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:16:42,726 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:16:49,769 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:16:56,822 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:17:03,876 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:17:10,916 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:17:17,956 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:17:24,999 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:17:32,027 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:17:39,069 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:17:46,097 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:17:53,122 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:18:00,148 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:18:07,180 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:18:14,226 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:18:21,263 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:18:28,293 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:18:35,332 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:18:42,355 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:18:49,399 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:18:56,430 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:19:03,488 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:19:10,554 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:19:17,590 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:19:24,625 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:19:31,679 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:19:38,716 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:19:45,757 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:19:52,808 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:19:59,860 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:20:06,915 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:20:13,952 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:20:20,978 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:20:28,020 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:20:35,068 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:20:37,091 WARNING desktop_v2.api: get_tracked_items failed: Cannot reach backend: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-04-30 18:20:42,105 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:20:49,154 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:20:56,195 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:21:03,231 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:21:10,279 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:21:17,337 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:21:24,395 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:21:31,421 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:21:38,461 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:21:45,497 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:21:52,532 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:21:59,580 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:22:06,635 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:22:13,675 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:22:20,707 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:22:27,760 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:22:34,801 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:22:41,841 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:22:48,878 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:22:55,926 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:23:02,976 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:23:10,019 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:23:17,075 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:23:24,105 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:23:31,141 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:23:38,201 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:23:45,241 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:23:52,275 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:23:59,316 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:24:06,365 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:24:13,397 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:24:20,430 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:24:27,469 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:24:34,502 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:24:41,553 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:24:48,571 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:24:55,608 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:25:02,640 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:25:09,689 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:25:16,718 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:25:23,765 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:25:30,810 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:25:37,845 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:25:39,881 WARNING desktop_v2.api: get_tracked_items failed: Cannot reach backend: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-04-30 18:25:44,892 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:25:51,940 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:25:58,988 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:26:06,038 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:26:13,095 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:26:20,147 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:26:27,186 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:26:34,220 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:26:41,260 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:26:48,304 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:26:55,342 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:27:02,384 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:27:09,418 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:27:16,449 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:27:23,501 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:27:30,559 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:27:37,601 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:27:44,645 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:27:51,667 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:27:58,731 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:28:05,766 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:28:12,811 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:28:19,852 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:28:26,925 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:28:33,963 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:28:41,000 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:28:48,046 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:28:55,105 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:29:02,146 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:29:09,189 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:29:16,265 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:29:23,308 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:29:30,350 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:29:37,379 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:29:44,427 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:29:51,471 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:29:58,508 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:30:05,565 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:30:12,604 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:30:19,652 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:30:26,695 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:30:33,733 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:30:40,773 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:30:42,803 WARNING desktop_v2.api: get_tracked_items failed: Cannot reach backend: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-04-30 18:30:47,817 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:30:54,845 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:31:01,884 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:31:08,934 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:31:15,972 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:31:23,035 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:31:30,084 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:31:37,125 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:31:44,162 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:31:51,211 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:31:58,229 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:32:05,250 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:32:12,288 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:32:19,351 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:32:26,396 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:32:33,448 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:32:40,484 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:32:47,529 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:32:54,577 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:33:01,619 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:33:08,650 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:33:15,698 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:33:22,752 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:33:28,251 INFO desktop_v2.graph: graph: login successful
+2026-04-30 18:33:29,776 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:33:36,837 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:33:43,862 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:33:50,904 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:33:57,959 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:34:05,034 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:34:12,072 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:34:19,113 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:34:26,147 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:34:33,217 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:34:40,261 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:34:47,311 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:34:54,370 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-04-30 18:35:01,399 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-05-03 14:05:50,853 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-03 14:05:52,416 WARNING desktop_v2.graph: graph: poll_inbox exception: 404 Client Error: Not Found for url: https://graph.microsoft.com/v1.0/me/mailFolders/inbox/messages?%24top=100&%24orderby=receivedDateTime+desc&%24select=id%2Csubject%2Cfrom%2CconversationId%2CinternetMessageHeaders%2CreceivedDateTime%2CbodyPreview
+2026-05-03 14:07:20,729 INFO desktop_v2.graph: graph: logged out, token cache cleared
+2026-05-04 11:48:24,050 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 11:48:59,540 WARNING desktop_v2.api: schedule/next HTTP 401
+2026-05-04 11:49:04,671 WARNING desktop_v2.api: schedule/next HTTP 401
+2026-05-04 15:00:43,562 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 15:05:47,731 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 15:10:51,947 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 15:15:56,226 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 15:55:14,685 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 15:55:34,972 WARNING desktop_v2.api: schedule/next HTTP 401
+2026-05-04 15:55:40,050 WARNING desktop_v2.api: schedule/next HTTP 401
+2026-05-04 15:55:45,167 WARNING desktop_v2.api: schedule/next HTTP 401
+2026-05-04 16:00:16,108 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 16:05:18,060 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 16:08:39,588 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-05-04 16:08:47,968 WARNING desktop_v2.outlook: send_email: failed to hena.mehta@getbasis.co — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:08:48,071 WARNING desktop_v2.scheduler: [FAILED] hena.mehta@getbasis.co — Freight Tiger | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:08:53,065 WARNING desktop_v2.outlook: send_email: failed to swapnil@freighttiger.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:08:53,184 WARNING desktop_v2.scheduler: [FAILED] swapnil@freighttiger.com — Freight Tiger | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:08:58,071 WARNING desktop_v2.outlook: send_email: failed to rajesh.s@freighttiger.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:08:58,149 WARNING desktop_v2.scheduler: [FAILED] rajesh.s@freighttiger.com — Freight Tiger | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:03,381 WARNING desktop_v2.outlook: send_email: failed to sidhant.srivastava@freighttiger.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:03,455 WARNING desktop_v2.scheduler: [FAILED] sidhant.srivastava@freighttiger.com — Freight Tiger | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:08,410 WARNING desktop_v2.outlook: send_email: failed to adityajha8906@gmail.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:08,468 WARNING desktop_v2.scheduler: [FAILED] adityajha8906@gmail.com — Diagnostic Test | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:13,846 WARNING desktop_v2.outlook: send_email: failed to sriram.r@freighttiger.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:13,896 WARNING desktop_v2.scheduler: [FAILED] sriram.r@freighttiger.com — Freight Tiger | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:18,729 WARNING desktop_v2.outlook: send_email: failed to anup.singhania@freighttiger.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:18,813 WARNING desktop_v2.scheduler: [FAILED] anup.singhania@freighttiger.com — Freight Tiger | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:23,660 WARNING desktop_v2.outlook: send_email: failed to pavan.muralidhar@freighttiger.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:23,722 WARNING desktop_v2.scheduler: [FAILED] pavan.muralidhar@freighttiger.com — Freight Tiger | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:28,854 WARNING desktop_v2.outlook: send_email: failed to varun.pathak@freighttiger.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:28,937 WARNING desktop_v2.scheduler: [FAILED] varun.pathak@freighttiger.com — Freight Tiger | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:33,962 WARNING desktop_v2.outlook: send_email: failed to arjuun@adf-foods.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:34,031 WARNING desktop_v2.scheduler: [FAILED] arjuun@adf-foods.com — ADF Foods | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:39,061 WARNING desktop_v2.outlook: send_email: failed to purvi@adf-foods.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:39,119 WARNING desktop_v2.scheduler: [FAILED] purvi@adf-foods.com — ADF Foods | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:44,140 WARNING desktop_v2.outlook: send_email: failed to upinder@adf-foods.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:44,276 WARNING desktop_v2.scheduler: [FAILED] upinder@adf-foods.com — ADF Foods | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:49,061 WARNING desktop_v2.outlook: send_email: failed to sumer@adf-foods.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:49,143 WARNING desktop_v2.scheduler: [FAILED] sumer@adf-foods.com — ADF Foods | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:54,209 WARNING desktop_v2.outlook: send_email: failed to srinivas@adf-foods.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:54,280 WARNING desktop_v2.scheduler: [FAILED] srinivas@adf-foods.com — ADF Foods | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:59,336 WARNING desktop_v2.outlook: send_email: failed to masud@adf-foods.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:09:59,457 WARNING desktop_v2.scheduler: [FAILED] masud@adf-foods.com — ADF Foods | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:09,483 WARNING desktop_v2.outlook: send_email: failed to deepak@adf-foods.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:09,540 WARNING desktop_v2.scheduler: [FAILED] deepak@adf-foods.com — ADF Foods | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:14,725 WARNING desktop_v2.outlook: send_email: failed to co_secretary@adf-foods.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:14,796 WARNING desktop_v2.scheduler: [FAILED] co_secretary@adf-foods.com — ADF Foods | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:19,505 WARNING desktop_v2.outlook: send_email: failed to maneck@adf-foods.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:19,571 WARNING desktop_v2.scheduler: [FAILED] maneck@adf-foods.com — ADF Foods | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:24,749 WARNING desktop_v2.outlook: send_email: failed to aayush@pjsglobal.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:24,803 WARNING desktop_v2.scheduler: [FAILED] aayush@pjsglobal.com — Pajson Agro India | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:29,710 WARNING desktop_v2.outlook: send_email: failed to roopal@pajsonagro.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:29,801 WARNING desktop_v2.scheduler: [FAILED] roopal@pajsonagro.com — Pajson Agro India | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:35,036 WARNING desktop_v2.outlook: send_email: failed to pk.bhagat@gramcover.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:35,124 WARNING desktop_v2.scheduler: [FAILED] pk.bhagat@gramcover.com — Gramcover | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:40,020 WARNING desktop_v2.outlook: send_email: failed to shibiya.arora@khetika.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:40,113 WARNING desktop_v2.scheduler: [FAILED] shibiya.arora@khetika.com — Khetika | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:45,062 WARNING desktop_v2.outlook: send_email: failed to jejurikar.rajesh@mahindra.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:45,106 WARNING desktop_v2.scheduler: [FAILED] jejurikar.rajesh@mahindra.com — Mahindra | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:50,355 WARNING desktop_v2.outlook: send_email: failed to joseph.devaprasad@techmahindra.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:50,475 WARNING desktop_v2.scheduler: [FAILED] joseph.devaprasad@techmahindra.com — Mahindra | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:10:52,736 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 16:11:00,409 WARNING desktop_v2.outlook: send_email: failed to jagan.sai@mahindra.com — (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:11:00,466 WARNING desktop_v2.scheduler: [FAILED] jagan.sai@mahindra.com — Mahindra | (-2147352567, 'Exception occurred.', (4096, 'Microsoft Outlook', 'The item has been moved or deleted.', None, 0, -2147221238), None)
+2026-05-04 16:11:35,083 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 16:16:36,748 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 16:16:46,972 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (86 tracked items)
+2026-05-04 16:17:00,369 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:01,456 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:01,825 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:02,127 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:02,356 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:02,553 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:02,748 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:03,347 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:03,488 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:03,685 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:03,887 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:04,129 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:04,397 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:04,547 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:04,755 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:04,909 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:17:10,034 WARNING desktop_v2.api: retry_failed error: HTTP 404: Not Found
+2026-05-04 16:20:58,487 WARNING desktop_v2.api: schedule/next HTTP 502
+2026-05-04 16:21:10,576 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:21:10,681 INFO desktop_v2.outlook: send_email: sent to adityajha8906@gmail.com conv_id=—
+2026-05-04 16:21:10,848 INFO desktop_v2.scheduler: [SENT] adityajha8906@gmail.com — Diagnostic Test
+2026-05-04 16:21:15,743 INFO desktop_v2.outlook: send_email: sent to narsale.tejas@mahindralogistics.com conv_id=—
+2026-05-04 16:21:15,844 INFO desktop_v2.scheduler: [SENT] narsale.tejas@mahindralogistics.com — Mahindra
+2026-05-04 16:21:20,846 INFO desktop_v2.outlook: send_email: sent to nisha.seemaldar@techmahindra.com conv_id=—
+2026-05-04 16:21:20,959 INFO desktop_v2.scheduler: [SENT] nisha.seemaldar@techmahindra.com — Mahindra
+2026-05-04 16:21:26,664 INFO desktop_v2.outlook: send_email: sent to mahindra.anand@mahindra.com conv_id=—
+2026-05-04 16:21:26,771 INFO desktop_v2.scheduler: [SENT] mahindra.anand@mahindra.com — Mahindra
+2026-05-04 16:21:31,078 INFO desktop_v2.outlook: send_email: sent to rahul.dharavat@techmahindra.com conv_id=—
+2026-05-04 16:21:31,213 INFO desktop_v2.scheduler: [SENT] rahul.dharavat@techmahindra.com — Mahindra
+2026-05-04 16:21:36,368 INFO desktop_v2.outlook: send_email: sent to v.rajesh@techmahindra.com conv_id=—
+2026-05-04 16:21:36,498 INFO desktop_v2.scheduler: [SENT] v.rajesh@techmahindra.com — Mahindra
+2026-05-04 16:21:41,720 INFO desktop_v2.outlook: send_email: sent to vadla.naresh@techmahindra.com conv_id=—
+2026-05-04 16:21:41,921 INFO desktop_v2.scheduler: [SENT] vadla.naresh@techmahindra.com — Mahindra
+2026-05-04 16:21:46,374 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:21:46,624 INFO desktop_v2.outlook: send_email: sent to aishwarya.patel@mahindralogistics.com conv_id=—
+2026-05-04 16:21:46,733 INFO desktop_v2.scheduler: [SENT] aishwarya.patel@mahindralogistics.com — Mahindra
+2026-05-04 16:21:51,373 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:21:51,494 INFO desktop_v2.outlook: send_email: sent to shah.anish@mahindra.com conv_id=—
+2026-05-04 16:21:51,576 INFO desktop_v2.scheduler: [SENT] shah.anish@mahindra.com — Mahindra
+2026-05-04 16:21:56,509 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:21:56,629 INFO desktop_v2.outlook: send_email: sent to neeta.singh@travelfoodservices.com conv_id=—
+2026-05-04 16:21:56,729 INFO desktop_v2.scheduler: [SENT] neeta.singh@travelfoodservices.com — Travel Food Services
+2026-05-04 16:22:02,411 INFO desktop_v2.outlook: send_email: sent to harsh.kothari@travelfoodservices.com conv_id=—
+2026-05-04 16:22:02,544 INFO desktop_v2.scheduler: [SENT] harsh.kothari@travelfoodservices.com — Travel Food Services
+2026-05-04 16:22:06,829 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:22:06,932 INFO desktop_v2.outlook: send_email: sent to venu.singaraju@travelfoodservices.com conv_id=—
+2026-05-04 16:22:07,027 INFO desktop_v2.scheduler: [SENT] venu.singaraju@travelfoodservices.com — Travel Food Services
+2026-05-04 16:22:11,725 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:22:11,975 INFO desktop_v2.outlook: send_email: sent to abhishek.saxena@travelfoodservices.com conv_id=—
+2026-05-04 16:22:12,071 INFO desktop_v2.scheduler: [SENT] abhishek.saxena@travelfoodservices.com — Travel Food Services
+2026-05-04 16:22:16,842 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:22:17,101 INFO desktop_v2.outlook: send_email: sent to maneck@adf-foods.com conv_id=—
+2026-05-04 16:22:17,183 INFO desktop_v2.scheduler: [SENT] maneck@adf-foods.com — ADF Foods
+2026-05-04 16:22:22,069 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:22:22,204 INFO desktop_v2.outlook: send_email: sent to roopal@pajsonagro.com conv_id=—
+2026-05-04 16:22:22,275 INFO desktop_v2.scheduler: [SENT] roopal@pajsonagro.com — Pajson Agro India
+2026-05-04 16:22:27,146 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:22:27,416 INFO desktop_v2.outlook: send_email: sent to upinder@adf-foods.com conv_id=—
+2026-05-04 16:22:27,627 INFO desktop_v2.scheduler: [SENT] upinder@adf-foods.com — ADF Foods
+2026-05-04 16:22:32,261 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:22:32,481 INFO desktop_v2.outlook: send_email: sent to masud@adf-foods.com conv_id=—
+2026-05-04 16:22:32,587 INFO desktop_v2.scheduler: [SENT] masud@adf-foods.com — ADF Foods
+2026-05-04 16:22:37,371 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:22:37,578 INFO desktop_v2.outlook: send_email: sent to sumer@adf-foods.com conv_id=—
+2026-05-04 16:22:37,701 INFO desktop_v2.scheduler: [SENT] sumer@adf-foods.com — ADF Foods
+2026-05-04 16:22:42,453 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:22:42,689 INFO desktop_v2.outlook: send_email: sent to deepak@adf-foods.com conv_id=—
+2026-05-04 16:22:42,788 INFO desktop_v2.scheduler: [SENT] deepak@adf-foods.com — ADF Foods
+2026-05-04 16:22:47,361 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:22:47,468 INFO desktop_v2.outlook: send_email: sent to purvi@adf-foods.com conv_id=—
+2026-05-04 16:22:47,597 INFO desktop_v2.scheduler: [SENT] purvi@adf-foods.com — ADF Foods
+2026-05-04 16:22:52,766 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:22:52,914 INFO desktop_v2.outlook: send_email: sent to arjuun@adf-foods.com conv_id=—
+2026-05-04 16:22:53,105 INFO desktop_v2.scheduler: [SENT] arjuun@adf-foods.com — ADF Foods
+2026-05-04 16:22:57,516 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:22:57,631 INFO desktop_v2.outlook: send_email: sent to co_secretary@adf-foods.com conv_id=—
+2026-05-04 16:22:57,777 INFO desktop_v2.scheduler: [SENT] co_secretary@adf-foods.com — ADF Foods
+2026-05-04 16:23:03,303 INFO desktop_v2.outlook: send_email: sent to srinivas@adf-foods.com conv_id=—
+2026-05-04 16:23:03,476 INFO desktop_v2.scheduler: [SENT] srinivas@adf-foods.com — ADF Foods
+2026-05-04 16:23:08,025 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:23:08,239 INFO desktop_v2.outlook: send_email: sent to shibiya.arora@khetika.com conv_id=—
+2026-05-04 16:23:08,349 INFO desktop_v2.scheduler: [SENT] shibiya.arora@khetika.com — Khetika
+2026-05-04 16:23:12,867 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:23:13,014 INFO desktop_v2.outlook: send_email: sent to hena.mehta@getbasis.co conv_id=—
+2026-05-04 16:23:13,095 INFO desktop_v2.scheduler: [SENT] hena.mehta@getbasis.co — Freight Tiger
+2026-05-04 16:23:18,033 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:23:18,145 INFO desktop_v2.outlook: send_email: sent to sidhant.srivastava@freighttiger.com conv_id=—
+2026-05-04 16:23:18,213 INFO desktop_v2.scheduler: [SENT] sidhant.srivastava@freighttiger.com — Freight Tiger
+2026-05-04 16:23:23,424 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:23:23,710 INFO desktop_v2.outlook: send_email: sent to joseph.devaprasad@techmahindra.com conv_id=—
+2026-05-04 16:23:23,854 INFO desktop_v2.scheduler: [SENT] joseph.devaprasad@techmahindra.com — Mahindra
+2026-05-04 16:23:28,464 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:23:28,749 INFO desktop_v2.outlook: send_email: sent to aayush@pjsglobal.com conv_id=—
+2026-05-04 16:23:28,830 INFO desktop_v2.scheduler: [SENT] aayush@pjsglobal.com — Pajson Agro India
+2026-05-04 16:23:33,663 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:23:33,931 INFO desktop_v2.outlook: send_email: sent to jagan.sai@mahindra.com conv_id=—
+2026-05-04 16:23:34,038 INFO desktop_v2.scheduler: [SENT] jagan.sai@mahindra.com — Mahindra
+2026-05-04 16:23:38,680 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:23:38,933 INFO desktop_v2.outlook: send_email: sent to pavan.muralidhar@freighttiger.com conv_id=—
+2026-05-04 16:23:39,091 INFO desktop_v2.scheduler: [SENT] pavan.muralidhar@freighttiger.com — Freight Tiger
+2026-05-04 16:23:43,775 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:23:43,913 INFO desktop_v2.outlook: send_email: sent to swapnil@freighttiger.com conv_id=—
+2026-05-04 16:23:44,011 INFO desktop_v2.scheduler: [SENT] swapnil@freighttiger.com — Freight Tiger
+2026-05-04 16:23:49,020 INFO desktop_v2.outlook: send_email: sent to rajesh.s@freighttiger.com conv_id=—
+2026-05-04 16:23:49,105 INFO desktop_v2.scheduler: [SENT] rajesh.s@freighttiger.com — Freight Tiger
+2026-05-04 16:23:54,339 INFO desktop_v2.outlook: send_email: sent to varun.pathak@freighttiger.com conv_id=—
+2026-05-04 16:23:54,523 INFO desktop_v2.scheduler: [SENT] varun.pathak@freighttiger.com — Freight Tiger
+2026-05-04 16:23:59,428 INFO desktop_v2.outlook: send_email: sent to jejurikar.rajesh@mahindra.com conv_id=—
+2026-05-04 16:23:59,517 INFO desktop_v2.scheduler: [SENT] jejurikar.rajesh@mahindra.com — Mahindra
+2026-05-04 16:24:04,495 INFO desktop_v2.outlook: send_email: sent to sriram.r@freighttiger.com conv_id=—
+2026-05-04 16:24:04,579 INFO desktop_v2.scheduler: [SENT] sriram.r@freighttiger.com — Freight Tiger
+2026-05-04 16:24:09,434 INFO desktop_v2.outlook: send_email: sent to pk.bhagat@gramcover.com conv_id=—
+2026-05-04 16:24:09,531 INFO desktop_v2.scheduler: [SENT] pk.bhagat@gramcover.com — Gramcover
+2026-05-04 16:24:14,418 INFO desktop_v2.outlook: send_email: sent to anup.singhania@freighttiger.com conv_id=—
+2026-05-04 16:24:14,508 INFO desktop_v2.scheduler: [SENT] anup.singhania@freighttiger.com — Freight Tiger
+2026-05-04 16:24:17,781 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (123 tracked items)
+2026-05-04 16:29:20,274 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (123 tracked items)
+2026-05-04 16:32:16,461 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:32:16,697 INFO desktop_v2.outlook: send_email: sent to vikas.kapoor@travelfoodservices.com conv_id=—
+2026-05-04 16:32:17,113 INFO desktop_v2.scheduler: [SENT] vikas.kapoor@travelfoodservices.com — Travel Food Services
+2026-05-04 16:32:21,569 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:32:21,747 INFO desktop_v2.outlook: send_email: sent to darpan.mehta@travelfoodservices.com conv_id=—
+2026-05-04 16:32:21,912 INFO desktop_v2.scheduler: [SENT] darpan.mehta@travelfoodservices.com — Travel Food Services
+2026-05-04 16:32:26,660 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:32:26,764 INFO desktop_v2.outlook: send_email: sent to rajeev@corianderleaf.com conv_id=—
+2026-05-04 16:32:26,895 INFO desktop_v2.scheduler: [SENT] rajeev@corianderleaf.com — Travel Food Services
+2026-05-04 16:32:31,730 WARNING desktop_v2.outlook: send_email: messages still in Outbox after SendAndReceive
+2026-05-04 16:32:31,829 INFO desktop_v2.outlook: send_email: sent to conrad.alves@travelfoodservices.com conv_id=—
+2026-05-04 16:32:31,955 INFO desktop_v2.scheduler: [SENT] conrad.alves@travelfoodservices.com — Travel Food Services
+2026-05-04 16:32:47,336 INFO desktop_v2.outlook: send_email: sent to mohan.vizag@travelfoodservices.com conv_id=—
+2026-05-04 16:32:47,438 INFO desktop_v2.scheduler: [SENT] mohan.vizag@travelfoodservices.com — Travel Food Services
+2026-05-04 16:32:52,532 INFO desktop_v2.outlook: send_email: sent to gaurav.dewan@travelfoodservices.com conv_id=—
+2026-05-04 16:32:52,733 INFO desktop_v2.scheduler: [SENT] gaurav.dewan@travelfoodservices.com — Travel Food Services
+2026-05-04 16:32:57,657 INFO desktop_v2.outlook: send_email: sent to varun.kapur@travelfoodservices.com conv_id=—
+2026-05-04 16:32:57,787 INFO desktop_v2.scheduler: [SENT] varun.kapur@travelfoodservices.com — Travel Food Services
+2026-05-04 16:34:12,770 WARNING desktop_v2.api: schedule/next HTTP 502
+2026-05-04 16:34:19,993 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-05-04 16:34:27,226 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-05-04 16:34:28,484 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 16:39:29,661 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 16:43:59,346 WARNING desktop_v2.api: schedule/next HTTP 502
+2026-05-04 16:44:30,116 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 16:49:31,141 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 16:54:33,636 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 16:59:34,225 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 17:04:37,345 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 17:09:37,896 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 17:12:15,354 WARNING desktop_v2.api: schedule/next HTTP 502
+2026-05-04 17:12:22,623 WARNING desktop_v2.api: schedule/next error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-05-04 17:14:42,998 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 17:19:43,224 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 17:24:44,612 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 17:29:44,768 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 17:34:49,349 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 17:39:49,483 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 17:44:49,681 INFO desktop_v2.scheduler: [INBOX] Polling inbox for replies (130 tracked items)
+2026-05-04 19:10:00,219 WARNING desktop_v2.api: schedule/next error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-04 19:10:00,222 WARNING desktop_v2.api: get_tracked_items failed: Cannot reach backend: [Errno 11001] getaddrinfo failed
+2026-05-04 19:11:42,998 WARNING desktop_v2.api: schedule/next error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-04 19:11:48,007 WARNING desktop_v2.api: schedule/next error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-04 19:11:53,038 WARNING desktop_v2.api: schedule/next error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-04 19:11:58,049 WARNING desktop_v2.api: schedule/next error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-04 19:12:03,064 WARNING desktop_v2.api: schedule/next error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-04 19:12:08,068 WARNING desktop_v2.api: schedule/next error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-04 19:12:13,072 WARNING desktop_v2.api: schedule/next error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-04 19:12:18,090 WARNING desktop_v2.api: schedule/next error: <urlopen error [Errno 11001] getaddrinfo failed>

@@ -1,0 +1,111 @@
+# CoherentConnect — production compose stack
+# Run from deploy/:
+#   cp .env.example .env   # then fill in real values
+#   docker compose up -d --build
+#
+# Architecture:
+#   internet → Caddy (:80/:443, auto-TLS) → frontend (:3000) → backend (:8000) → RDS
+#
+# Only Caddy is exposed to the host network. Frontend and backend are reachable
+# only via the internal compose network, by service name (http://backend:8000).
+
+name: coherentconnect
+
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    image: cc-backend:latest
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # Override anything from .env that must be container-specific
+      PORT: "8000"
+      ENV: "production"
+      # Ensure DB migrations / stale-run cleanup run under the real DATABASE_URL
+      PYTHONUNBUFFERED: "1"
+    expose:
+      - "8000"
+    networks:
+      - ccnet
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; urllib.request.urlopen('http://localhost:8000/health', timeout=3); sys.exit(0)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 40s
+      retries: 3
+
+  frontend:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_HERO_VARIANT: "${NEXT_PUBLIC_HERO_VARIANT:-india}"
+        AUTH0_DOMAIN: "${AUTH0_DOMAIN}"
+        AUTH0_CLIENT_ID: "${AUTH0_CLIENT_ID}"
+        AUTH0_CLIENT_SECRET: "${AUTH0_CLIENT_SECRET}"
+        AUTH0_SECRET: "${AUTH0_SECRET}"
+        AUTH0_ISSUER_BASE_URL: "${AUTH0_ISSUER_BASE_URL}"
+        # Public origin for Auth0 (/auth/* callbacks). If unset, same as FRONTEND_URL.
+        APP_BASE_URL: "${APP_BASE_URL:-$FRONTEND_URL}"
+        # Razorpay public key — baked into the JS bundle at build time
+        NEXT_PUBLIC_RAZORPAY_KEY_ID: "${NEXT_PUBLIC_RAZORPAY_KEY_ID}"
+    image: cc-frontend:latest
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # Frontend reaches backend via the internal compose network
+      BACKEND_URL: "http://backend:8000"
+      # Runtime must match build: Auth0 client reads APP_BASE_URL for callback URLs
+      APP_BASE_URL: "${APP_BASE_URL:-$FRONTEND_URL}"
+      NODE_ENV: "production"
+      PORT: "3000"
+      HOSTNAME: "0.0.0.0"
+    expose:
+      - "3000"
+    depends_on:
+      backend:
+        condition: service_started
+    networks:
+      - ccnet
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/api/health',r=>process.exit(r.statusCode===200?0:1)).on('error',()=>process.exit(1))"]
+      interval: 15s
+      timeout: 8s
+      start_period: 30s
+      retries: 3
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"   # HTTP/3 (optional for Caddy)
+    environment:
+      DOMAIN: "${DOMAIN:?DOMAIN env var required (e.g. coherentconnect.ai)}"
+      ACME_EMAIL: "${ACME_EMAIL:-admin@example.com}"
+      # Canonical sslip.io for this instance’s public IP: 13-204-121-44 => 13-204-121-44.sslip.io
+      SSLIP_HOST: "${SSLIP_HOST:-13-204-121-44.sslip.io}"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data             # TLS certs persist across restarts
+      - caddy_config:/config
+    depends_on:
+      backend:
+        condition: service_healthy
+      frontend:
+        condition: service_healthy
+    networks:
+      - ccnet
+
+networks:
+  ccnet:
+    driver: bridge
+
+volumes:
+  caddy_data:
+  caddy_config:

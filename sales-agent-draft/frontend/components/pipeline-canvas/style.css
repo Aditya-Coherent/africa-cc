@@ -1,0 +1,769 @@
+/* ─── Pipeline canvas — uses warm parchment design tokens from globals.css ─── */
+
+:root {
+  /* Local canvas tokens — derived from globals.css */
+  --pc-bg:           var(--bg);
+  --pc-surface:      var(--surface);
+  --pc-surface-soft: var(--surface-raised);
+  --pc-border:       var(--border);
+  --pc-border-soft:  color-mix(in srgb, var(--border) 60%, transparent);
+  --pc-text:         var(--text);
+  --pc-text-2:       var(--text-secondary);
+  --pc-text-muted:   var(--text-muted);
+  --pc-text-xmuted:  var(--text-xmuted);
+
+  /* Status colors map to semantic tokens */
+  --pc-running:       var(--accent);
+  --pc-running-soft:  var(--accent-light);
+  --pc-running-glow:  var(--accent-glow);
+  --pc-success:       var(--green);
+  --pc-success-soft:  var(--green-light);
+  --pc-failed:        var(--red);
+  --pc-failed-soft:   var(--red-light);
+  --pc-warn:          var(--accent-mid);
+  --pc-warn-soft:     var(--amber-light);
+  --pc-info:          var(--blue);
+  --pc-info-soft:     var(--blue-light);
+}
+
+/* === Background & viewport === */
+.pipeline-canvas-root {
+  background: var(--pc-bg);
+}
+
+.workflow-panel-animation .react-flow__viewport {
+  transition: transform 0.3s ease-in-out;
+}
+
+.workflow-node-animation .react-flow__node {
+  transition: transform 0.25s cubic-bezier(0.34, 1.16, 0.64, 1);
+}
+
+#workflow-container .react-flow__nodesselection-rect,
+#workflow-container .react-flow__selection {
+  border: 1px solid var(--pc-running);
+  background: color-mix(in srgb, var(--pc-running) 8%, transparent);
+}
+
+#workflow-container .react-flow__attribution {
+  background: none !important;
+}
+
+/* === Hover lift === */
+#workflow-container .react-flow__node {
+  cursor: pointer;
+  /* Let status pills / shadows that extend past the node box stay visible */
+  overflow: visible;
+}
+
+#workflow-container .react-flow__node:hover .pipeline-node-card {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* === Card chrome (shared by all nodes) === */
+.pipeline-node-card {
+  position: relative;
+  background: var(--pc-surface);
+  border: 1px solid var(--pc-border);
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+  font-family: var(--font-sans);
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s cubic-bezier(0.34, 1.16, 0.64, 1),
+              box-shadow 0.2s ease,
+              border-color 0.2s ease,
+              opacity 0.25s ease;
+}
+
+.pipeline-node-card.is-selected {
+  border-color: var(--pc-running);
+  box-shadow: 0 0 0 3px var(--pc-running-glow), var(--shadow-md);
+}
+
+.pipeline-node-card.is-running { border-color: var(--pc-running); }
+.pipeline-node-card.is-success { border-color: var(--pc-success); }
+.pipeline-node-card.is-failed  { border-color: var(--pc-failed); }
+.pipeline-node-card.is-warn    { border-color: var(--pc-warn); }
+.pipeline-node-card.is-dimmed  { opacity: 0.25; }
+
+.pipeline-node-card .pc-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px 10px;
+}
+
+.pipeline-node-card .pc-tile {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--pc-running-soft);
+  color: var(--pc-running);
+}
+
+.pipeline-node-card .pc-tile.tile-success { background: var(--pc-success-soft); color: var(--pc-success); }
+.pipeline-node-card .pc-tile.tile-failed  { background: var(--pc-failed-soft);  color: var(--pc-failed); }
+.pipeline-node-card .pc-tile.tile-warn    { background: var(--pc-warn-soft);    color: var(--pc-warn); }
+.pipeline-node-card .pc-tile.tile-info    { background: var(--pc-info-soft);    color: var(--pc-info); }
+.pipeline-node-card .pc-tile.tile-neutral { background: var(--pc-surface-soft); color: var(--pc-text-2); }
+
+.pipeline-node-card .pc-title-block { flex: 1; min-width: 0; }
+
+.pipeline-node-card .pc-kind {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--pc-text-muted);
+  line-height: 1.2;
+  margin-bottom: 1px;
+}
+
+.pipeline-node-card .pc-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--pc-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.3;
+}
+
+.pipeline-node-card .pc-body {
+  padding: 0 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+/* Body inside a fixed-height card — body fills remaining space and scrolls
+   internally when content exceeds it. Keeps node footprint stable so ELK
+   layout doesn't have to reflow when content grows. */
+.pipeline-node-card .pc-body.pc-body-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--pc-border) transparent;
+}
+.pipeline-node-card .pc-body.pc-body-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.pipeline-node-card .pc-body.pc-body-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.pipeline-node-card .pc-body.pc-body-scroll::-webkit-scrollbar-thumb {
+  background: var(--pc-border);
+  border-radius: 3px;
+}
+.pipeline-node-card .pc-body.pc-body-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--pc-text-muted);
+}
+
+/* Hug layout: card height follows content (no flex-stretched empty body). */
+.pipeline-node-card.pipeline-node-card--hug {
+  height: auto;
+}
+.pipeline-node-card.pipeline-node-card--hug .pc-body.pc-body-hug {
+  flex: 0 0 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  max-height: 360px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--pc-border) transparent;
+}
+.pipeline-node-card.pipeline-node-card--hug .pc-body.pc-body-hug::-webkit-scrollbar {
+  width: 6px;
+}
+.pipeline-node-card.pipeline-node-card--hug .pc-body.pc-body-hug::-webkit-scrollbar-thumb {
+  background: var(--pc-border);
+  border-radius: 3px;
+}
+
+.pipeline-node-card .pc-footer {
+  padding: 8px 14px 10px;
+  border-top: 1px solid var(--pc-border-soft);
+  font-size: 11px;
+  font-style: italic;
+  color: var(--pc-text-muted);
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+/* Root hub: step + progress + tile strip (was missing; unstyled = broken column stack) */
+.pipeline-node-card .pc-hub-step {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+}
+.pipeline-node-card .pc-hub-step-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--pc-text);
+  line-height: 1.35;
+  flex: 1;
+  min-width: 0;
+}
+.pipeline-node-card .pc-hub-step-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  font-size: 10.5px;
+  font-weight: 500;
+  color: var(--pc-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.pipeline-node-card .pc-hub-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+.pipeline-node-card .pc-hub-progress .pc-progress-track {
+  flex: 1;
+  min-width: 0;
+}
+.pipeline-node-card .pc-progress-track-tall {
+  height: 6px;
+}
+.pipeline-node-card .pc-hub-progress-pct {
+  flex-shrink: 0;
+  width: 2.75rem;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--pc-text-2);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  line-height: 1.2;
+}
+.pipeline-node-card .pc-hub-tiles {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding-top: 2px;
+}
+.pipeline-node-card .pc-hub-tile {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 6px 4px;
+  border-radius: 8px;
+  background: var(--pc-surface-soft);
+  border: 1px solid var(--pc-border-soft);
+}
+.pipeline-node-card .pc-hub-tile-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--pc-running);
+  line-height: 1;
+}
+.pipeline-node-card .pc-hub-tile-num {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--pc-text);
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.pipeline-node-card .pc-hub-tile-label {
+  font-size: 8.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.25px;
+  color: var(--pc-text-muted);
+  line-height: 1.2;
+}
+
+.pipeline-node-card .pc-cost-pill {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--pc-text-2);
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--pc-surface-soft);
+  border: 1px solid var(--pc-border-soft);
+  line-height: 1.2;
+}
+
+/* Status badge floating at top-left of card */
+.pc-status-badge {
+  position: absolute;
+  top: -8px;
+  left: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--pc-surface);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  text-transform: uppercase;
+  box-shadow: var(--shadow-xs);
+  z-index: 5;
+  white-space: nowrap;
+}
+
+.pc-status-badge.status-running   { color: var(--pc-running); border: 1px solid color-mix(in srgb, var(--pc-running) 30%, transparent); }
+.pc-status-badge.status-success   { color: var(--pc-success); border: 1px solid color-mix(in srgb, var(--pc-success) 30%, transparent); }
+.pc-status-badge.status-failed    { color: var(--pc-failed);  border: 1px solid color-mix(in srgb, var(--pc-failed) 30%, transparent); }
+.pc-status-badge.status-warn      { color: var(--pc-warn);    border: 1px solid color-mix(in srgb, var(--pc-warn) 30%, transparent); }
+.pc-status-badge.status-waiting   { color: var(--pc-text-muted); border: 1px solid var(--pc-border); }
+
+/* === Animated entrance === */
+@keyframes pipeline-node-enter {
+  0% { opacity: 0; transform: translateY(14px) scale(0.96); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.pipeline-node-card {
+  animation: pipeline-node-enter 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* === Status glow rings === */
+@keyframes pipeline-glow-running {
+  0%, 100% { box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--pc-running) 35%, transparent), var(--shadow-sm); }
+  50%       { box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--pc-running) 65%, transparent), var(--shadow-sm); }
+}
+
+.pipeline-glow-running { animation: pipeline-glow-running 2.4s ease-in-out infinite; }
+
+.pipeline-glow-failed {
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--pc-failed) 40%, transparent), var(--shadow-sm) !important;
+}
+
+@keyframes pipeline-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.55; transform: scale(0.94); }
+}
+
+@keyframes pipeline-skeleton-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* === Edge dot === */
+.pipeline-edge-dot {
+  fill: var(--pc-running);
+  filter: drop-shadow(0 0 4px color-mix(in srgb, var(--pc-running) 80%, transparent));
+}
+
+.lucide-spin { animation: spin 1.2s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* === Inline metric chips used by node bodies === */
+.pc-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 7px;
+  border-radius: 4px;
+  font-size: 10.5px;
+  font-weight: 600;
+  background: var(--pc-surface-soft);
+  color: var(--pc-text-2);
+  border: 1px solid var(--pc-border-soft);
+  white-space: nowrap;
+}
+.pc-chip.tone-running { background: var(--pc-running-soft); color: var(--pc-running); border-color: color-mix(in srgb, var(--pc-running) 25%, transparent); }
+.pc-chip.tone-success { background: var(--pc-success-soft); color: var(--pc-success); border-color: color-mix(in srgb, var(--pc-success) 25%, transparent); }
+.pc-chip.tone-failed  { background: var(--pc-failed-soft);  color: var(--pc-failed);  border-color: color-mix(in srgb, var(--pc-failed) 25%, transparent); }
+.pc-chip.tone-warn    { background: var(--pc-warn-soft);    color: var(--pc-warn);    border-color: color-mix(in srgb, var(--pc-warn) 25%, transparent); }
+.pc-chip.tone-info    { background: var(--pc-info-soft);    color: var(--pc-info);    border-color: color-mix(in srgb, var(--pc-info) 25%, transparent); }
+
+.pc-stat-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--pc-text-2);
+}
+.pc-stat-row b { color: var(--pc-text); font-weight: 600; }
+
+.pc-progress-track {
+  height: 4px;
+  background: var(--pc-surface-soft);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.pc-progress-fill {
+  height: 100%;
+  background: var(--pc-running);
+  transition: width 0.3s ease;
+}
+.pc-progress-fill.fill-success { background: var(--pc-success); }
+.pc-progress-fill.fill-warn    { background: var(--pc-warn); }
+
+/* === Sample-name pill === */
+.pc-name-pill {
+  font-size: 10px;
+  padding: 2px 6px;
+  background: var(--pc-surface);
+  border: 1px solid var(--pc-border);
+  border-radius: 4px;
+  color: var(--pc-text-2);
+}
+.pc-name-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.pc-name-pill-more {
+  font-size: 10px;
+  padding: 2px 6px;
+  color: var(--pc-text-muted);
+  font-style: italic;
+}
+
+/* === Inline list (rows inside pool nodes — no separate leaf cards) === */
+.pc-inline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 4px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--pc-border);
+}
+.pc-inline-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--pc-text-2);
+  line-height: 1.3;
+}
+.pc-inline-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+  min-width: 0;
+}
+.pc-inline-more {
+  font-size: 10px;
+  color: var(--pc-text-muted);
+  font-style: italic;
+  margin-top: 2px;
+}
+.pc-inline-skeleton {
+  opacity: 0.55;
+}
+.pc-shimmer-text {
+  background: linear-gradient(
+    90deg,
+    var(--pc-text-muted) 0%,
+    var(--pc-text-2) 50%,
+    var(--pc-text-muted) 100%
+  );
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: pc-shimmer 1.6s ease-in-out infinite;
+  font-style: italic;
+}
+@keyframes pc-shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* === Lead row (rich avatar + role + confidence) === */
+.pc-lead-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--pc-border);
+}
+.pc-lead-row:last-child { border-bottom: none; }
+.pc-avatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--pc-accent-soft, rgba(217, 119, 6, 0.12));
+  color: var(--pc-warn, #b45309);
+  font-size: 9px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.3px;
+  flex-shrink: 0;
+}
+.pc-avatar-sm {
+  width: 18px;
+  height: 18px;
+  font-size: 8px;
+  background: var(--pc-info-soft, rgba(37, 99, 235, 0.10));
+  color: var(--pc-info, #2563eb);
+}
+.pc-lead-meta {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  gap: 1px;
+}
+.pc-lead-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--pc-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pc-lead-role {
+  font-size: 10px;
+  color: var(--pc-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pc-conf-badge {
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+.pc-conf-badge[data-tone="high"] {
+  background: var(--pc-success-soft, rgba(22, 163, 74, 0.12));
+  color: var(--pc-success, #15803d);
+}
+.pc-conf-badge[data-tone="mid"] {
+  background: var(--pc-warn-soft, rgba(217, 119, 6, 0.12));
+  color: var(--pc-warn, #b45309);
+}
+.pc-conf-badge[data-tone="low"] {
+  background: var(--pc-surface);
+  color: var(--pc-text-muted);
+}
+
+/* === Email row (avatar + recipient + subject + status dot) === */
+.pc-email-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--pc-border);
+}
+.pc-email-row:last-child { border-bottom: none; }
+.pc-email-meta {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  gap: 1px;
+}
+.pc-email-to {
+  font-size: 9px;
+  color: var(--pc-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+.pc-email-subject {
+  font-size: 11px;
+  color: var(--pc-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pc-email-status {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.pc-email-status-ok   { background: var(--pc-success, #15803d); }
+.pc-email-status-run  { background: var(--pc-info, #2563eb); animation: pc-pulse 1.4s ease-in-out infinite; }
+.pc-email-status-wait { background: var(--pc-text-muted); opacity: 0.4; }
+@keyframes pc-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.5; transform: scale(1.4); }
+}
+
+/* === Autochain rows === */
+.pc-ac-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--pc-text-2);
+  margin-top: 6px;
+}
+.pc-ac-label {
+  flex: 1;
+  font-weight: 500;
+}
+.pc-ac-count {
+  font-size: 11px;
+  color: var(--pc-text);
+}
+.pc-progress-fill.fill-info { background: var(--pc-info, #2563eb); }
+
+/* Empty-state summary block — used when a phase succeeded but data isn't
+   present (e.g. another industry was picked for enrichment in this run). */
+.pc-empty-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0 4px;
+  border-top: 1px dashed var(--pc-border);
+  margin-top: 4px;
+}
+.pc-empty-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  flex: 1;
+  min-width: 0;
+}
+.pc-empty-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--pc-text);
+}
+.pc-empty-sub {
+  font-size: 10px;
+  color: var(--pc-text-muted);
+}
+
+/* === Side panel (slide-in detail) === */
+.pc-side-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 420px;
+  max-width: 100%;
+  background: var(--pc-surface);
+  border-left: 1px solid var(--pc-border);
+  box-shadow: var(--shadow-lg);
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  font-family: var(--font-sans);
+}
+.pc-side-panel.is-open { transform: translateX(0); }
+.pc-side-panel-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--pc-border-soft);
+}
+.pc-side-panel-title {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--pc-text);
+}
+.pc-side-panel-kind {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--pc-text-muted);
+}
+.pc-side-panel-close {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--pc-text-muted);
+  padding: 4px;
+  border-radius: 4px;
+}
+.pc-side-panel-close:hover { background: var(--pc-surface-soft); color: var(--pc-text); }
+.pc-side-panel-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 18px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.pc-section { display: flex; flex-direction: column; gap: 6px; }
+.pc-section-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--pc-text-muted);
+}
+.pc-section p { font-size: 12.5px; color: var(--pc-text-2); line-height: 1.55; margin: 0; }
+.pc-kv { display: flex; gap: 8px; font-size: 12px; color: var(--pc-text-2); }
+.pc-kv .pc-k { width: 110px; flex-shrink: 0; color: var(--pc-text-muted); }
+.pc-kv .pc-v { color: var(--pc-text); font-weight: 500; }
+.pc-list { margin: 0; padding-left: 16px; font-size: 12.5px; color: var(--pc-text-2); line-height: 1.55; }
+.pc-list li { margin-bottom: 3px; }
+
+.pc-event-list { display: flex; flex-direction: column; gap: 4px; }
+.pc-event-row {
+  display: flex; gap: 8px;
+  font-size: 11.5px;
+  color: var(--pc-text-2);
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--pc-surface-soft);
+}
+.pc-event-row .pc-event-time { color: var(--pc-text-xmuted); font-variant-numeric: tabular-nums; min-width: 48px; }
+
+/* === Background dots (ReactFlow) === */
+#workflow-container .react-flow__background {
+  opacity: 0.4;
+}
+
+/* === MiniMap & controls polish === */
+#workflow-container .react-flow__minimap {
+  background-color: color-mix(in srgb, var(--pc-surface) 85%, transparent);
+  border: 1px solid var(--pc-border);
+  border-radius: 10px;
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-sm);
+}
+#workflow-container .react-flow__minimap-mask {
+  fill: color-mix(in srgb, var(--pc-running) 8%, transparent);
+  stroke: color-mix(in srgb, var(--pc-running) 40%, transparent);
+  stroke-width: 1.5;
+}
+#workflow-container .react-flow__controls {
+  background: color-mix(in srgb, var(--pc-surface) 92%, transparent);
+  border: 1px solid var(--pc-border);
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(12px);
+  overflow: hidden;
+}
+#workflow-container .react-flow__controls-button {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--pc-border-soft);
+  color: var(--pc-text-2);
+  transition: background 0.15s, color 0.15s;
+}
+#workflow-container .react-flow__controls-button:hover {
+  background: var(--pc-running-soft);
+  color: var(--pc-running);
+}
+#workflow-container .react-flow__controls-button:last-child { border-bottom: none; }

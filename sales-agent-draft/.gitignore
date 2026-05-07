@@ -1,0 +1,160 @@
+# Secrets
+.env
+*.env
+!deploy/.env.example
+.cookies/
+*.pem
+*.key
+
+# UI/UX prototypes — local sketches, not shipped
+prototypes/
+
+# Runtime enrichment cache
+backend/data/.cache/
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+*.db.backup*
+
+# Generated pipeline data
+embeddings.npy
+embeddings_ids.json
+articles_export.json
+cluster_report.json
+trends_tree.json
+trends_summary.txt
+industry_impacts.json
+discovered_companies*.json
+contacts_batch_*.json
+backend/data/2026*/
+backend/data/real_*/
+backend/data/test*/
+backend/data/audit-*/
+backend/data/verify_*/
+backend/data/shared_*
+backend/data/*/companies.json
+*.bak
+
+# Debug / test scripts
+_test_orig_prompt.py
+_verify_all.py
+check_pdf.py
+clean_junk_companies.py
+cleanup_stale_db.py
+clear_worklist.py
+backend.log
+debug-*.log
+*.pdf
+.pytest_cache/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Remotion (entire folder — separate project)
+remotion/
+
+# Scout SDK (local development only — not shipped via git)
+scout/
+
+# Temp working directories
+temp/
+
+# Tools / IDE
+# Local test run output (root)
+test-results/
+
+# Smart crawl exploratory tests (gitignored per plan)
+tests/smart_crawl/
+
+.superpowers/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archives & temp
+_archive/
+old_frontend/
+*.output
+outreach_emails.json
+merge_outreach.py
+
+# Docs / research (not production code)
+docs/
+ARCHITECTURE.md
+CORE_FEATURES.md
+CORE_FEATURES_LIVE.md
+EMAIL_TO_PRESENTER_TEAM.md
+SYSTEM_ARCHITECTURE_FINAL.md
+SYSTEM_LIVE_STATUS.md
+lead-detail-snapshot.md
+
+# One-off data scripts
+backend/data/add_diverse_contacts.py
+backend/data/expanded_articles.json
+backend/data/feedback.json
+backend/data/fix_encoding.py
+backend/data/insert_trend_rows.py
+backend/data/merge_contacts.py
+backend/data/populate_emails.py
+backend/data/regen_emails.py
+backend/data/researched_companies.json
+backend/data/seed_leads.py
+backend/data/enrich_mock.py
+backend/data/generate_cf_rd_emails.py
+backend/data/generate_perfect_emails.py
+
+# Demo scripts
+demo_reset.py
+record-demo.py
+dashboard_snapshot.md
+DEMO_VIDEO_SCRIPT.md
+
+# Desktop client (managed/distributed separately, kept local)
+Desktop Client/
+
+# Desktop v2 (new minimal client — kept local, not shipped via git)
+desktop_v2/
+
+# Local diagnostic / recovery scripts (kept local, not shipped)
+add_test_email.py
+backfill_from_outlook.py
+reset_data.py
+
+# Playwright MCP outputs (screenshots, snapshots, console logs)
+.playwright-mcp/
+**/.playwright-mcp/
+
+# Claude Code local settings/sessions
+.claude/
+
+# Design prototypes and sketches (not production assets)
+.skillkit/
+prototype/
+*.png
+*-preview.html
+logo-intro.css
+breathe-dark.png
+breathe-light.png
+color-test.png
+intro-*.png
+phase-*.png
+pipeline-*.png
+stack-diagram.png
+stroke-draw.png

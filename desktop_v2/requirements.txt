@@ -1,0 +1,3 @@
+msal
+requests
+pywin32  # Windows only — optional, used as fallback if Graph not authenticated

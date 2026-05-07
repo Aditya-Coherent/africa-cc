@@ -1,0 +1,162 @@
+# Render Blueprint — CoherentConnect (testing / free tier)
+#
+# Deploys two services from a single git branch:
+#   1. coherentconnect-backend  — FastAPI + uvicorn (Python 3.12)
+#   2. coherentconnect-frontend — Next.js 16 (Node 20)
+#
+# Database is NOT defined here — we keep using the existing AWS RDS Postgres
+# (DATABASE_URL env var). Render's free Postgres expires after 90 days, so
+# pointing at RDS keeps the data stable.
+#
+# All secrets are `sync: false` — Render prompts for them during the first
+# blueprint deploy and stores them encrypted. Nothing sensitive lives in git.
+#
+# Free-tier notes:
+#   - Services sleep after 15 min inactivity; first request cold-boots ~30 s.
+#   - 512 MB RAM per service. ScrapeGraphAI / Playwright are NOT installed
+#     via browser binaries to stay within the memory budget. The deep-research
+#     pipeline treats ScrapeGraph as a fallback that fails soft, so the rest
+#     of the flow still works.
+#   - No persistent disk. diskcache directory resets on every deploy (first
+#     request after a deploy is slow; subsequent hits are warm in-process).
+
+services:
+  # ────────────────────────────────────────────────────────────────────────
+  # Backend — FastAPI
+  # ────────────────────────────────────────────────────────────────────────
+  - type: web
+    name: coherentconnect-backend
+    runtime: python
+    plan: free
+    region: singapore          # closest to AWS ap-south-1 where RDS lives
+    branch: main
+    rootDir: .
+    buildCommand: |
+      pip install --upgrade pip
+      pip install -r requirements.txt
+    startCommand: python -u -m uvicorn backend.main:app --host 0.0.0.0 --port $PORT --log-level info
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      # ── Runtime ──────────────────────────────────────────────
+      - key: PYTHON_VERSION
+        value: "3.12"
+      - key: PYTHONUNBUFFERED
+        value: "1"                # force stdout flush so startup errors surface in Render logs
+      - key: MOCK_MODE
+        value: "false"
+      - key: EMAIL_BRAIN_CONCURRENCY
+        value: "3"             # keep low on 512 MB to avoid OOM on burst
+      - key: DEEP_RESEARCH_CONCURRENCY
+        value: "3"
+
+      # ── Database (AWS RDS) ──────────────────────────────────
+      - key: DATABASE_URL
+        sync: false             # paste RDS URL; append ?sslmode=require
+
+      # ── LLM / AI ───────────────────────────────────────────
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+
+      # ── News providers ─────────────────────────────────────
+      - key: NEWSAPI_KEY
+        sync: false
+      - key: GNEWS_API_KEY
+        sync: false
+      - key: MEDIASTACK_API_KEY
+        sync: false
+      - key: TAVILY_API_KEY
+        sync: false
+
+      # ── Contact enrichment ─────────────────────────────────
+      - key: HUNTER_API_KEY
+        sync: false
+      - key: APOLLO_API_KEY
+        sync: false
+
+      # ── Auth0 ──────────────────────────────────────────────
+      - key: AUTH0_DOMAIN
+        sync: false
+      - key: AUTH0_CLIENT_ID
+        sync: false
+      - key: AUTH0_CLIENT_SECRET
+        sync: false
+      - key: AUTH0_SECRET
+        sync: false
+      - key: APP_BASE_URL
+        sync: false              # set to the FRONTEND render URL after first deploy
+      - key: FRONTEND_URL
+        sync: false              # same value as APP_BASE_URL — used by backend/accounts/email.py for redirect links
+
+      # ── Nylas (email send) ─────────────────────────────────
+      - key: NYLAS_API_KEY
+        sync: false
+      - key: NYLAS_CLIENT_ID
+        sync: false
+      - key: NYLAS_API_URI
+        value: https://api.us.nylas.com
+      - key: NYLAS_WEBHOOK_SECRET
+        sync: false
+      - key: NYLAS_STATE_SECRET
+        sync: false
+
+      # ── CORS ──────────────────────────────────────────────
+      # Frontend URL must be in this comma-separated list; set to the frontend
+      # Render URL after the first deploy (e.g. https://coherentconnect-frontend.onrender.com)
+      - key: CORS_ORIGINS
+        sync: false
+
+      # ── Country / market targeting (optional override) ────
+      - key: COUNTRY_NAME
+        value: India
+
+      # ── Proxy between frontend and backend ────────────────
+      - key: PROXY_SECRET
+        sync: false              # same value as frontend's PROXY_SECRET
+
+  # ────────────────────────────────────────────────────────────────────────
+  # Frontend — Next.js
+  # ────────────────────────────────────────────────────────────────────────
+  - type: web
+    name: coherentconnect-frontend
+    runtime: node
+    plan: free
+    region: singapore
+    branch: main
+    rootDir: frontend
+    buildCommand: |
+      npm install
+      npm run build
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      # Backend URL — paste the backend service URL after its first successful deploy
+      # (e.g. https://coherentconnect-backend.onrender.com)
+      - key: BACKEND_URL
+        sync: false
+      - key: NEXT_PUBLIC_API_URL
+        sync: false              # same value as BACKEND_URL
+      - key: FRONTEND_URL
+        sync: false              # this service's own URL
+      - key: NEXT_PUBLIC_USE_PROXY
+        value: "true"
+      # Server-side proxy auth (same value as backend's PROXY_SECRET)
+      - key: PROXY_SECRET
+        sync: false
+      # Auth0 — same values as backend
+      - key: AUTH0_DOMAIN
+        sync: false
+      - key: AUTH0_CLIENT_ID
+        sync: false
+      - key: AUTH0_CLIENT_SECRET
+        sync: false
+      - key: AUTH0_SECRET
+        sync: false
+      - key: APP_BASE_URL
+        sync: false              # this service's own URL

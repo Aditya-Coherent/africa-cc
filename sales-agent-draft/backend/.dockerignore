@@ -1,0 +1,77 @@
+# Note: build context is the repo root. Paths here are relative to repo root.
+
+# Version control & CI
+.git
+.github
+.gitignore
+.gitattributes
+
+# Frontend (not needed in backend image)
+frontend/
+node_modules/
+package.json
+package-lock.json
+
+# Python caches / virtualenvs
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local dev / logs / DBs
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.db.backup*
+*.log
+backend.log
+debug-*.log
+
+# Runtime caches & generated data
+backend/data/.cache/
+backend/data/2026*/
+backend/data/real_*/
+backend/data/test*/
+backend/data/audit-*/
+backend/data/verify_*/
+backend/data/shared_*/
+backend/data/*/companies.json
+
+# Pipeline outputs
+embeddings.npy
+embeddings_ids.json
+articles_export.json
+cluster_report.json
+trends_tree.json
+trends_summary.txt
+industry_impacts.json
+discovered_companies*.json
+contacts_batch_*.json
+outreach_emails.json
+*.pdf
+*.bak
+
+# Docs & misc
+docs/
+prototypes/
+_archive/
+old_frontend/
+.playwright-mcp/
+.vscode/
+.idea/
+.superpowers/
+tests/smart_crawl/
+
+# Deploy artifacts (avoid including the deploy dir inside the image)
+deploy/
+
+# Screenshots & temp pngs
+*.png
+*.jpg

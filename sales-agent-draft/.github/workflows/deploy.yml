@@ -1,0 +1,134 @@
+name: Deploy to EC2
+
+# Deploys from the `6.33-pm` branch only.
+# Any push / merge to it auto-redeploys EC2. Pushes to feat/* (e.g. feat/marketing-redesign) do NOT run this job — merge or cherry-pick into 6.33-pm to go live on EC2.
+# Triggers:
+#   - Auto: every push / merge to 6.33-pm
+#   - Manual: "Run workflow" button in the Actions tab
+on:
+  push:
+    branches: ['6.33-pm']
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - '.gitignore'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-ec2
+  cancel-in-progress: false    # never cancel a deploy mid-flight
+
+jobs:
+  deploy:
+    name: Build and deploy on EC2
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    steps:
+      - name: Pre-flight — is EC2 reachable on port 22?
+        # Gives a clear "cannot reach host" diagnostic before the SSH step
+        # runs (and masks the host in logs). If this step fails, the issue is
+        # one of: instance stopped, security group blocking 22, stale EC2_HOST
+        # secret, or Elastic IP not attached. None of these are fixable from CI.
+        env:
+          EC2_HOST: ${{ secrets.EC2_HOST }}
+        run: |
+          set -e
+          if [ -z "${EC2_HOST}" ]; then
+            echo "::error::EC2_HOST secret is not set"
+            exit 1
+          fi
+          echo "Probing port 22 (host hidden)…"
+          for i in 1 2 3; do
+            if timeout 10 bash -c "</dev/tcp/${EC2_HOST}/22" 2>/dev/null; then
+              echo "✅ Port 22 reachable on attempt $i"
+              exit 0
+            fi
+            echo "  attempt $i failed, sleeping 10s…"
+            sleep 10
+          done
+          echo "::error::EC2_HOST:22 unreachable after 3 attempts. Check: instance running, security group allows 22, EC2_HOST secret matches current public IP."
+          exit 1
+
+      - name: SSH to EC2 and redeploy
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host:     ${{ secrets.EC2_HOST }}        # Elastic IP or sslip.io / real domain
+          username: ${{ secrets.EC2_USER }}        # typically "ubuntu"
+          key:      ${{ secrets.EC2_SSH_KEY }}     # private key (paste full PEM)
+          port:     22
+          timeout: 30s                             # dial timeout (default 10s is tight for some regions)
+          command_timeout: 15m
+          script_stop: true
+          envs: GH_TOKEN
+          script: |
+            set -euo pipefail
+
+            APP_DIR=/opt/coherentconnect
+            cd "$APP_DIR"
+
+            echo "▶ Pulling latest code…"
+            # Authenticate the HTTPS remote with the Actions token (no plaintext creds stored)
+            git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/Aditya-Coherent/sales-agent-draft-.git"
+            git fetch origin
+            git reset --hard origin/6.33-pm
+            # Strip the token from the remote URL so it isn't stored in .git/config
+            git remote set-url origin "https://github.com/Aditya-Coherent/sales-agent-draft-.git"
+
+            cd deploy
+
+            echo "▶ Freeing disk before build…"
+            docker image prune -af --filter "until=24h" 2>/dev/null || true
+            docker builder prune -f --keep-storage 2g 2>/dev/null || true
+            docker volume prune -f 2>/dev/null || true
+            df -h /
+
+            echo "▶ Rebuilding and restarting containers…"
+            docker compose pull --quiet caddy   # only caddy is from registry
+            docker compose up -d --build --remove-orphans || COMPOSE_FAILED=1
+
+            echo "▶ Reloading Caddy config…"
+            # Print what Caddy is actually running to confirm the new Caddyfile loaded
+            docker compose exec -T caddy cat /etc/caddy/Caddyfile || true
+            # Validate the config first
+            docker compose exec -T caddy caddy validate --config /etc/caddy/Caddyfile || true
+            # Force a full Caddy container restart to guarantee the new Caddyfile is used
+            docker compose restart caddy
+            sleep 5
+
+            echo "▶ Container status and frontend logs…"
+            docker compose ps
+            docker compose logs --tail=80 frontend 2>&1 || true
+            free -h; df -h /
+
+            if [ "${COMPOSE_FAILED:-0}" = "1" ]; then
+              echo "::error:: docker compose up failed — see frontend logs above"
+              exit 1
+            fi
+
+            echo "▶ Pruning dangling images (free disk)…"
+            docker image prune -f
+
+            echo "▶ Waiting for health…"
+            for i in {1..20}; do
+              if docker compose ps --format json | jq -e '.[] | select(.Service=="backend" and .Health=="healthy")' >/dev/null 2>&1; then
+                echo "✅ Backend healthy"
+                break
+              fi
+              sleep 3
+            done
+
+            docker compose ps
+
+      - name: Post-deploy — HTTPS smoke (api/health)
+        if: success()
+        run: |
+          for u in "https://coherentconnect.ai/api/health" "https://13-204-121-44.sslip.io/api/health"; do
+            echo "GET $u"
+            if ! curl -sSf --connect-timeout 20 --max-time 35 -o /dev/null "$u"; then
+              echo "::warning::Smoke failed: $u — check Caddy (docker compose logs caddy) and deploy/.env DOMAIN, SSLIP_HOST, ACME_EMAIL on EC2"
+            fi
+          done
+          echo "✅ smoke finished"

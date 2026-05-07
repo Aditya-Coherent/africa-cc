@@ -1,0 +1,10 @@
+{
+  "backend_url": "https://coherentconnect.ai",
+  "pat": "ccpat_ZUgGTHnwN0-UhmChCgTpC-rbm0CeYR3AKr1bYBruBsM",
+  "from_smtp": "aditya@salescompany.info",
+  "verified_user": {
+    "user_id": "google-oauth2|105255098786514789244",
+    "email": "internalcmi7@gmail.com",
+    "name": "Internal CMI7"
+  }
+}

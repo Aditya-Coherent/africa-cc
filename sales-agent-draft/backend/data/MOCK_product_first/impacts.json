@@ -1,0 +1,332 @@
+[
+  {
+    "trend_label": "India IPO & Capital Markets Acceleration",
+    "trend_description": "Powerica's Rs 1,100 crore IPO opens March 24 (price band Rs 375-395). Choice International launched twin Nifty NFOs on March 19. BMW and Mercedes-Benz India announced simultaneous April 1 price hikes. Reliance Jio hired 17 bankers for a potential IPO. India's primary market activity reflects broad corporate confidence in equity markets despite rupee depreciation.",
+    "direct_industries": [
+      {
+        "name": "Capital Markets / Investment Banking",
+        "reasoning": "IPO pipeline is expanding rapidly - Powerica opening March 24, Reliance Jio hiring 17 bankers. Investment banks managing book-running mandates are in active deal mode. Decision-makers at HDFC, Kotak, ICICI Securities, Axis Capital are evaluating research and intelligence platforms for deal origination and due diligence."
+      },
+      {
+        "name": "Mutual Funds / Asset Management",
+        "reasoning": "Choice International's twin NFO launch (Nifty 50 + Nifty Next 50, March 19) signals AMCs are in active product expansion mode. Edelweiss AMC also launched a hybrid passive index fund. HDFC AMC, Nippon India, Mirae Asset are responding to NFO competition with investor analytics and distribution upgrades."
+      }
+    ],
+    "indirect_industries": [
+      {
+        "name": "Power Solutions & DG Manufacturers",
+        "reasoning": "Powerica's IPO roadshow is putting India's DG market on investors' radars. Cummins India (Powerica's primary engine supplier), Kirloskar Oil Engines, and Greaves Cotton are being evaluated by fund managers and strategic acquirers based on Powerica's disclosed data centre and EV charging demand data."
+      },
+      {
+        "name": "Luxury Automotive / Auto OEMs",
+        "reasoning": "BMW India's simultaneous 2% price hike (April 1) alongside Mercedes-Benz and Audi India signals industry-wide input cost inflation. Auto OEM CFOs are making pricing strategy, hedging, and supply chain finance decisions. Tata Motors, M&M, and Maruti are re-evaluating FY27 pricing models."
+      }
+    ],
+    "indirect_second_order": [
+      {
+        "name": "Financial Technology / Fintech",
+        "reasoning": "IPO market acceleration is driving demand for digital investment platforms, DEMAT account analytics, and retail investor intelligence tools. Zerodha, Groww, Upstox, and Angel One are re-evaluating user acquisition and analytics stacks as NFO competition intensifies."
+      }
+    ],
+    "verified_direct": [
+      {
+        "name": "Capital Markets / Investment Banking",
+        "reasoning": "Powerica IPO opens March 24; Reliance Jio hired 17 bankers - confirmed March 19."
+      },
+      {
+        "name": "Mutual Funds / Asset Management",
+        "reasoning": "Choice International launched twin Nifty NFOs on March 19; Edelweiss launched hybrid passive fund same week."
+      }
+    ],
+    "verified_indirect": [
+      {
+        "name": "Power Solutions & DG Manufacturers",
+        "reasoning": "Powerica IPO positions DG sector for investor scrutiny; Cummins India directly named as key supplier."
+      }
+    ],
+    "enrichment": {
+      "trigger_type": "funding",
+      "causal_chain": [
+        "Powerica, Reliance Jio (17 bankers hired), and 12 other mid-cap firms filed DRHP or hired bankers in March 2026 - IPO pipeline is the fullest since 2021.",
+        "IPO-bound companies need defensible market sizing (TAM/SAM), competitive benchmarking, and sector intelligence for SEBI prospectus filings.",
+        "Investment banks running book-building mandates need sector research for pitch books, valuations, and roadshow materials.",
+        "CFOs and Heads of IR at IPO-bound companies have a 90-day window before prospectus lock-in.",
+        "CMI pre-IPO intelligence package (market sizing + competitive map + comparable multiples) is directly referenced in SEBI-compliant DRHPs."
+      ],
+      "pain_points": {
+        "Capital Markets / Investment Banking": [
+          "Deal pipeline opacity - need early IPO signals before competitors engage",
+          "Sector-specific research gaps for pitch books and due diligence"
+        ],
+        "Mutual Funds / Asset Management": [
+          "NFO launch timing intelligence - need sector-level demand forecasts",
+          "AUM market share gaps vs competing fund houses"
+        ],
+        "Power Solutions & DG Manufacturers": [
+          "Powerica IPO roadshow puts DG market on investor radar - Cummins India and Kirloskar need competitive positioning data",
+          "Data centre and EV charging demand projections from Powerica RHP being used by fund managers for sector valuation"
+        ],
+        "Luxury Automotive / Auto OEMs": [
+          "BMW and Mercedes-Benz simultaneous April 1 price hike signals input cost inflation - need FX hedging and supply chain finance intelligence",
+          "OEM CFOs re-evaluating FY27 pricing models against rupee depreciation trajectory"
+        ]
+      },
+      "target_roles": [
+        "Managing Director",
+        "CFO",
+        "Head of Investor Relations",
+        "VP Research"
+      ],
+      "service_match": {
+        "Industry Trend Reports": "Custom market sizing reports with defensible TAM/SAM numbers for SEBI-compliant IPO prospectus and investor roadshow materials.",
+        "Competitive Intelligence": "Sector-specific competitor profiles and market share data for investment bank pitch books and due diligence."
+      },
+      "buying_signals": "Multiple IPO filings in single quarter. Companies actively preparing prospectus. 90-day window before SEBI filing locks in research partnerships."
+    }
+  },
+  {
+    "trend_label": "India Clean Energy Investment Surge 2026",
+    "trend_description": "India's Bharat Electricity Summit 2026 (March 19) crystallised a $2.2 trillion, 20-year investment mandate. PM Modi invited global investors. Solar capacity to quadruple to 509 GW, wind to triple to 155 GW, non-fossil fuel target 786 GW by 2035-36. State-backed and private RE developers announced major expansion plans, triggering procurement across solar EPC, grid infrastructure, storage, and capital markets.",
+    "direct_industries": [
+      {
+        "name": "Renewable Energy & Power Infrastructure",
+        "reasoning": "Summit-attending RE developers (Adani Green, NTPC Green, ReNew, Greenko, Acme Solar) are now in active procurement mode. EPC partner selection, bid filing for SECI 50 GW calendar, and strategic intelligence requirements are urgent. CEO and VP BD decision-makers have a 60-day action window."
+      },
+      {
+        "name": "Capital Markets / Investment Banking",
+        "reasoning": "Rs 1.2 lakh crore green bond issuances planned for FY27. HDFC, Kotak, and Axis Capital structuring green finance mandates need sector benchmarks and SECI project pipeline intelligence for bond prospectus documentation."
+      }
+    ],
+    "indirect_industries": [
+      {
+        "name": "Data Centre & Power Infrastructure",
+        "reasoning": "Data centre power demand tripling to 4.7 GW by FY2030 (Powerica IPO RHP). Data centre operators (NTT Data, CtrlS, Yotta) need RE PPA intelligence and grid reliability assessments before long-term procurement decisions."
+      },
+      {
+        "name": "Specialty Chemicals & Intermediates",
+        "reasoning": "Solar panel manufacturing expansion drives demand for specialty chemicals used in photovoltaic production - EVA encapsulants, backsheet resins, and silane coupling agents. Deepak Nitrite and SRF evaluating capacity expansion plans tied to Waaree Rs 6,200 crore Nagpur plant."
+      },
+      {
+        "name": "Mutual Funds / Asset Management",
+        "reasoning": "SECI 50 GW auction calendar and $2.2T commitment triggered 6 clean energy NFOs and ESG funds in March 2026 alone. HDFC AMC, Nippon India, and Mirae Asset portfolio managers need clean energy sector coverage for fund positioning."
+      }
+    ],
+    "indirect_second_order": [
+      {
+        "name": "EV Charging Networks",
+        "reasoning": "EV charging demand projected to jump from 3.6 GW to 10.8 GW by 2030 (Powerica IPO RHP). Grid reliability improvements from summit-driven investment will unlock EV charging operator rollout from 20,000 to 100,000+ stations."
+      }
+    ],
+    "verified_direct": [
+      {
+        "name": "Renewable Energy & Power Infrastructure",
+        "reasoning": "Summit-attending RE developers (Adani Green, NTPC Green, ReNew, Greenko, Acme Solar) are now in active procurement mode. EPC partner selection, bid filing for SECI 50 GW calendar, and strategic intelligence requirements are urgent. CEO and VP BD decision-makers have a 60-day action window."
+      }
+    ],
+    "verified_indirect": [
+      {
+        "name": "Data Centre & Power Infrastructure",
+        "reasoning": "Data centre power demand tripling to 4.7 GW by FY2030 (Powerica IPO RHP). Data centre operators (NTT Data, CtrlS, Yotta) need RE PPA intelligence and grid reliability assessments before long-term procurement decisions."
+      }
+    ],
+    "enrichment": {
+      "trigger_type": "regulatory",
+      "causal_chain": [
+        "Bharat Electricity Summit 2026 (March 19) announces $2.2T, 20-year national clean energy mandate - transforms from policy goal to immediate procurement mandate.",
+        "SECI releases 50 GW FY27 auction calendar within 72 hours - developers must bid within 90 days or lose first-mover position.",
+        "Five major RE developers (Adani, Greenko, ReNew, NTPC, Acme) race to lock EPC partners and file bids.",
+        "Grid integration bottleneck surfaces: 786 GW non-fossil requires 12,000 km new transmission + 100 GW BESS.",
+        "International capital floods in: Masdar $5B, Macquarie $3B, GIC Singapore $2B - green bond market opens 100bps below WACC."
+      ],
+      "pain_points": {
+        "Renewable Energy & Power Infrastructure": [
+          "SECI tender pipeline complexity - need competitor bid intelligence",
+          "EPC partner due diligence gaps before 90-day bid window closes"
+        ],
+        "Capital Markets / Investment Banking": [
+          "Green bond structuring intelligence for Rs 1.2 lakh crore planned issuances",
+          "Sector benchmarks for RE IPO valuations (Adani Green comps)"
+        ],
+        "Data Centre & Power Infrastructure": [
+          "RE PPA pricing intelligence for long-term power procurement decisions",
+          "Grid reliability impact modelling for data centre SLA commitments"
+        ]
+      },
+      "target_roles": [
+        "CEO",
+        "VP Business Development",
+        "Chief Strategy Officer",
+        "CFO"
+      ],
+      "service_match": {
+        "Market Intelligence Platform": "AI-powered competitive landscape analysis for SECI tender pipeline, RE capacity build-out dynamics, and green bond market sizing."
+      },
+      "buying_signals": "SECI 50 GW auction window opens April 2026. Developers making EPC partner decisions now. $2.2T mandate triggers immediate procurement conversations."
+    }
+  },
+  {
+    "trend_label": "India Trade Resilience & Export Protection Push",
+    "trend_description": "Commerce Ministry launched the Rs 497 crore RELIEF scheme for exporters hit by West Asia freight disruption. ECGC designated as nodal agency. DGTR recommended anti-dumping duties on Chinese DASDA chemical following Deepak Nitrite's complaint. NITI Aayog released Rs 7,500 crore incentive roadmap for sports goods manufacturing exports. 1,200 MSMEs registered for RELIEF scheme in first 72 hours.",
+    "direct_industries": [
+      {
+        "name": "Specialty Chemicals & Intermediates",
+        "reasoning": "Deepak Nitrite filed the anti-dumping complaint on DASDA that triggered the DGTR investigation - and won. Reference price-based duty of $3,453/ton now recommended. This directly benefits Indian DASDA and dye intermediate manufacturers. Rs 8,000 crore opportunity as Chinese competition is curtailed."
+      },
+      {
+        "name": "Textiles & Apparel",
+        "reasoning": "DASDA is the key raw material for optical brightening agents in textile processing. Anti-dumping duty recommendation directly raises input cost certainty for Indian dye and textile manufacturers. RELIEF scheme eligibility assessment is urgent for 1,200+ registered MSMEs."
+      }
+    ],
+    "indirect_industries": [
+      {
+        "name": "Logistics & Supply Chain",
+        "reasoning": "West Asia crisis has caused freight escalation and war-risk insurance surcharges on the corridor handling $178B of India trade. RELIEF scheme operational details require logistics intelligence. Chabahar corridor and INSTC route viability intelligence is in demand."
+      },
+      {
+        "name": "Pharmaceuticals & Life Sciences",
+        "reasoning": "Pharma API and formulations export disruption through West Asia routes affects Rs 22,000 crore of exports. RELIEF scheme covers pharma exporters - eligibility intelligence and freight cost impact analysis are priority for supply chain heads."
+      },
+      {
+        "name": "Trade Finance",
+        "reasoning": "RELIEF scheme activation triggers trade finance demand from 1,200 registered MSMEs. IndusInd Bank, Axis Bank, and YES Bank trade desks evaluating export credit and LC facilities for RELIEF scheme beneficiaries."
+      }
+    ],
+    "indirect_second_order": [
+      {
+        "name": "Trade Credit Insurance",
+        "reasoning": "RELIEF scheme activation puts trade credit insurance back on the agenda for mid-market exporters. ECGC, New India Assurance, Euler Hermes India, and Coface India are fielding inbound enquiries from MSME exporters applying for RELIEF scheme top-up coverage."
+      }
+    ],
+    "verified_direct": [
+      {
+        "name": "Specialty Chemicals & Intermediates",
+        "reasoning": "Deepak Nitrite filed the anti-dumping complaint on DASDA that triggered the DGTR investigation - and won. Reference price-based duty of $3,453/ton now recommended. This directly benefits Indian DASDA and dye intermediate manufacturers. Rs 8,000 crore opportunity as Chinese competition is curtailed."
+      }
+    ],
+    "verified_indirect": [
+      {
+        "name": "Logistics & Supply Chain",
+        "reasoning": "West Asia crisis has caused freight escalation and war-risk insurance surcharges on the corridor handling $178B of India trade. RELIEF scheme operational details require logistics intelligence. Chabahar corridor and INSTC route viability intelligence is in demand."
+      }
+    ],
+    "enrichment": {
+      "trigger_type": "regulatory",
+      "causal_chain": [
+        "West Asia crisis escalates in February 2026 - freight surcharges on Suez corridor rise 340%, war-risk insurance premiums triple.",
+        "Commerce Ministry launches Rs 497 crore RELIEF scheme March 15 - 1,200 MSMEs register in 72 hours, signalling urgency.",
+        "DGTR recommends anti-dumping duty ($3,453/ton reference price) on Chinese DASDA following Deepak Nitrite complaint - March 19.",
+        "Anti-dumping window creates immediate competitive advantage for Indian specialty chemical manufacturers with 90-day response window.",
+        "NITI Aayog Rs 7,500 crore export incentive roadmap opens procurement for sector intelligence across textiles, pharma, and chemicals."
+      ],
+      "pain_points": {
+        "Specialty Chemicals & Intermediates": [
+          "DASDA anti-dumping duty creates expansion opportunity - need market sizing for capacity investment justification",
+          "Competitor capacity mapping gap (SRF, Aarti, Vinati) as Chinese supply shrinks"
+        ],
+        "Textiles & Apparel": [
+          "RELIEF scheme eligibility intelligence - which products qualify, what documentation",
+          "West Asia freight rerouting cost impact on export competitiveness"
+        ],
+        "Logistics & Supply Chain": [
+          "Chabahar-INSTC corridor feasibility intelligence vs traditional Suez routing",
+          "Real-time West Asia freight rate tracking for contract repricing"
+        ]
+      },
+      "target_roles": [
+        "VP Supply Chain",
+        "Chief Procurement Officer",
+        "Export Director",
+        "Head of Strategy"
+      ],
+      "service_match": {
+        "Market Intelligence Platform": "Tracks trade policy changes, anti-dumping impacts, RELIEF scheme eligibility, and competitive positioning across chemicals, textiles, and logistics."
+      },
+      "buying_signals": "RELIEF scheme registration deadline creates immediate urgency. DGTR anti-dumping recommendation triggers procurement strategy changes within 30 days."
+    }
+  },
+  {
+    "trend_label": "India FTA Momentum - EU, US & Russia Deals",
+    "trend_description": "India's trade diplomacy entered its most intensive multi-front negotiation sprint in history. EU freight forwarders (Kuehne+Nagel, DB Schenker, DHL) publicly announced India supply chain deepening following EU-India FTA conclusion (January 27, 2026). Commerce Minister Piyush Goyal confirmed ministerial-level agreement on India-US trade deal structure with agriculture protection carve-outs. India-Russia FTA talks escalated to official government-to-government level with joint task force established March 20, 2026.",
+    "direct_industries": [
+      {
+        "name": "IT Services & Digital Trade",
+        "reasoning": "EU-India FTA preferential access for Indian IT services in the 18T EUR EU market creates an immediate market entry window. Infosys, Wipro, HCL, and TCS are in active BD mode. Chief Revenue Officers and Global Heads of Sales making intelligence investment decisions now."
+      },
+      {
+        "name": "Pharmaceuticals & Life Sciences",
+        "reasoning": "EU FTA accelerates EMA approval pathways and grants zero-duty access for Indian generics. Lupin, Dr Reddy's, Laurus Labs, and Sun Pharma EU BD heads are mapping competitive positioning before April 1 FTA effectiveness."
+      }
+    ],
+    "indirect_industries": [
+      {
+        "name": "Logistics & Supply Chain",
+        "reasoning": "FTA-driven India-EU trade surge creates demand for EU-corridor freight solutions. INSTC via Chabahar becomes viable alternative to Suez as West Asia conflict persists. Intelligence on corridor choice is a board-level procurement decision."
+      },
+      {
+        "name": "Textiles & Apparel",
+        "reasoning": "EU textile tariff elimination makes Indian garment exports competitive vs Bangladesh and Vietnam. Welspun, Arvind, and Raymond are mapping EU market entry. Intelligence on buyer profiles and competitor positioning is high-urgency."
+      },
+      {
+        "name": "International Trade & Distribution",
+        "reasoning": "FTA-driven bilateral trade expansion creates demand for trade intelligence - tariff schedules, DGFT notifications, preferential origin documentation, and market entry strategy. Trade distribution companies need real-time FTA impact monitoring."
+      },
+      {
+        "name": "Specialty Chemicals & Intermediates",
+        "reasoning": "EU FTA zero-duty access for specialty chemicals creates first-mover export opportunity. Deepak Nitrite, Aarti Industries, and Vinati Organics EU heads evaluating pricing and distribution intelligence for the post-FTA market."
+      }
+    ],
+    "indirect_second_order": [
+      {
+        "name": "Financial Technology / Fintech",
+        "reasoning": "FTA-driven cross-border trade expansion creates demand for multi-currency payment platforms, trade finance digitisation, and FX hedging tools. Razorpay, Cashfree, and Instamojo are evaluating international payment corridors for EU/US corridor expansion."
+      }
+    ],
+    "verified_direct": [
+      {
+        "name": "IT Services & Digital Trade",
+        "reasoning": "EU-India FTA preferential access for Indian IT services in the 18T EUR EU market creates an immediate market entry window. Infosys, Wipro, HCL, and TCS are in active BD mode. Chief Revenue Officers and Global Heads of Sales making intelligence investment decisions now."
+      }
+    ],
+    "verified_indirect": [
+      {
+        "name": "Logistics & Supply Chain",
+        "reasoning": "FTA-driven India-EU trade surge creates demand for EU-corridor freight solutions. INSTC via Chabahar becomes viable alternative to Suez as West Asia conflict persists. Intelligence on corridor choice is a board-level procurement decision."
+      }
+    ],
+    "enrichment": {
+      "trigger_type": "regulatory",
+      "causal_chain": [
+        "India-EU FTA concluded January 27, 2026 - zero-duty access for 95% of Indian goods entering the 18T EUR EU market begins April 1, 2026.",
+        "India-US deal framework agreed March 19 - pharma, IT services, and auto components in preferential treatment scope.",
+        "India-Russia FTA joint task force formed March 20 - Rs 85,000 crore bilateral trade set to double via INSTC corridor.",
+        "Companies have 60-90 day window to restructure supply chains, file preferential origin certificates, and lock in EU distribution before competitors.",
+        "CMI FTA Impact Intelligence tracks tariff schedules, DGFT notifications, and competitive mapping across all three corridors."
+      ],
+      "pain_points": {
+        "IT Services / Digital Trade": [
+          "EU GDPR and Digital Services Act compliance gaps for new market entry",
+          "Competitive displacement risk from EU-local providers without FTA-level market access"
+        ],
+        "Pharmaceuticals & Life Sciences": [
+          "EMA approval pathway acceleration under FTA - first-mover advantage window is 12-18 months",
+          "CMC documentation and GMP audit readiness for EU market entry"
+        ],
+        "Logistics & Freight Services": [
+          "Route optimisation gap: INSTC vs traditional Suez corridor cost modelling",
+          "West Asia crisis freight surcharges compounding the trade corridor decision"
+        ]
+      },
+      "target_roles": [
+        "Head of International Business",
+        "Chief Strategy Officer",
+        "VP Export Sales",
+        "CFO"
+      ],
+      "service_match": {
+        "Market Intelligence Platform": "FTA Impact Intelligence - tracks tariff schedules, DGFT notifications, and competitive landscape across EU, US, and Russia corridors.",
+        "Competitive Intelligence": "Country-specific competitor profiles for Indian exporters entering EU and US markets post-FTA."
+      },
+      "buying_signals": "FTA effective April 1, 2026 - 60-day window for supply chain restructuring. EU freight forwarders already making India announcements. Board-level decisions being made right now."
+    }
+  }
+]

@@ -1,0 +1,25 @@
+node_modules
+.next
+out
+.env
+.env.*
+!.env.example
+
+# VCS
+.git
+.gitignore
+
+# Editor / OS
+.vscode
+.idea
+.DS_Store
+
+# Build artefacts / caches
+*.log
+npm-debug.log*
+.turbo
+coverage
+
+# Tests / misc
+test-results/
+.playwright-mcp/

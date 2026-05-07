@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scout-sdk"
+version = "0.1.0"
+description = "Plug-in scrape & research SDK: tiered fetch cascade, structured extraction, vertical extractors, brand/diff/data-island, deep research."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal", email = "micoherent7@gmail.com" }]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Operating System :: OS Independent",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+  "httpx[http2]>=0.27",
+  "trafilatura>=2.0",
+  "openai>=1.40",
+  "ddgs>=4.0",
+  "beautifulsoup4>=4.12",
+  "lxml>=5.0",
+  "cachetools>=5.3",
+  "diskcache>=5.6",
+  "xxhash>=3.4",
+  "pydantic>=2.6",
+  "tldextract>=5.1",
+  "python-dateutil>=2.9",
+]
+
+[project.optional-dependencies]
+scrapling = ["scrapling>=0.2.99", "curl_cffi>=0.7"]
+playwright = ["playwright>=1.48"]
+crawl4ai = ["crawl4ai>=0.6"]
+pdf = ["pdfplumber>=0.11"]
+js = ["quickjs>=1.20"]
+cli = ["click>=8.1"]
+all = [
+  "scrapling>=0.2.99",
+  "curl_cffi>=0.7",
+  "playwright>=1.48",
+  "crawl4ai>=0.6",
+  "pdfplumber>=0.11",
+  "click>=8.1",
+]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.23", "ruff>=0.6"]
+
+[project.scripts]
+scout = "scout.cli:main"
+
+[project.entry-points."scout.extractors"]
+
+[project.urls]
+Homepage = "https://github.com/coherentconnect/scout-sdk"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["scout*"]
+exclude = ["backend*", "frontend*", "temp*", "tests*", "deploy*", "docs*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["scout/tests"]
